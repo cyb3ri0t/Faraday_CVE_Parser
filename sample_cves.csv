@@ -1,0 +1,11 @@
+name,cve,severity,description,host_ip,host_os,resolution,refs,cwe,status,confirmed,data,tags,policyviolations
+Apache Log4Shell RCE,CVE-2021-44228,critical,Apache Log4j2 JNDI lookup RCE. CVSS 10.0,192.168.1.10,Linux,Upgrade Log4j to 2.15.0+,https://nvd.nist.gov/vuln/detail/CVE-2021-44228,CWE-917,opened,True,CVSS 10.0,,
+Spring4Shell RCE,CVE-2022-22965,critical,Spring Framework RCE via Data Binding,192.168.1.10,Linux,Upgrade to Spring 5.3.18+,https://nvd.nist.gov/vuln/detail/CVE-2022-22965,CWE-94,opened,True,CVSS 9.8,,
+OpenSSL Heartbleed,CVE-2014-0160,high,Memory leak via TLS heartbeat,192.168.1.20,Linux,Upgrade OpenSSL to 1.0.1g,https://nvd.nist.gov/vuln/detail/CVE-2014-0160,CWE-125,opened,True,Port 443,,
+EternalBlue SMB RCE,CVE-2017-0144,critical,SMBv1 used by WannaCry,192.168.1.30,Windows,"Apply MS17-010, disable SMBv1",https://nvd.nist.gov/vuln/detail/CVE-2017-0144,CWE-119,opened,True,Port 445,,
+Shellshock Bash RCE,CVE-2014-6271,critical,Bash env injection via CGI,192.168.1.20,Linux,Update Bash,https://nvd.nist.gov/vuln/detail/CVE-2014-6271,CWE-78,opened,True,CGI,,
+Dirty COW LPE,CVE-2016-5195,high,Linux kernel race condition LPE,192.168.1.40,Linux,Update kernel to 4.8.3+,https://nvd.nist.gov/vuln/detail/CVE-2016-5195,CWE-362,opened,True,Kernel 4.4.0,,
+ProxyLogon Exchange RCE,CVE-2021-26855,critical,SSRF in Exchange pre-auth RCE,192.168.1.50,Windows Server,Apply KB5000871,https://nvd.nist.gov/vuln/detail/CVE-2021-26855,CWE-918,opened,True,Exchange 2019,,
+Sudo Baron Samedit LPE,CVE-2021-3156,high,Heap overflow in sudo → root,192.168.1.40,Linux,Upgrade sudo to 1.9.5p2,https://nvd.nist.gov/vuln/detail/CVE-2021-3156,CWE-122,opened,True,sudo 1.8.21,,
+Zerologon Domain Takeover,CVE-2020-1472,critical,Netlogon flaw → AD domain takeover,192.168.1.5,Windows Server,Apply Aug 2020 Security Update,https://nvd.nist.gov/vuln/detail/CVE-2020-1472,CWE-330,opened,True,DC host,,
+Citrix ADC Path Traversal RCE,CVE-2019-19781,critical,Citrix ADC path traversal → unauthenticated RCE,192.168.1.60,Citrix ADC,"Apply CTX267027, block /vpns/",https://nvd.nist.gov/vuln/detail/CVE-2019-19781,CWE-22,opened,False,NS12.1,,

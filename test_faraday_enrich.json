@@ -1,0 +1,2950 @@
+{
+  "cves": [
+    {
+      "name": "Vulnerabilit\u00e0 di elemento di percorso di ricerca non controllato in Dell Repository Manager per esecuzione di codice remoto",
+      "cve": "CVE-2026-21420",
+      "severity": "high",
+      "description": "Dell Repository Manager (DRM), versioni precedenti alla 3.4.8, contiene una vulnerabilit\u00e0 di elemento di percorso di ricerca non controllato. Un utente malintenzionato con accesso locale e privilegi bassi potrebbe potenzialmente sfruttare questa vulnerabilit\u00e0, portando all'esecuzione di codice arbitrario e all'escalation dei privilegi.",
+      "resolution": "Aggiornare Dell Repository Manager alla versione 3.4.8 o successiva per risolvere l'esecuzione di codice arbitrario e l'escalation dei privilegi.\n\nRemediation steps:\n  \u2022 Aggiornare Dell Repository Manager alla versione 3.4.8 o successiva.\n  \u2022 Applicare le patch o gli aggiornamenti forniti dal fornitore.\n  \u2022 Limitare l'accesso locale per gli utenti con privilegi minimi.\n  \u2022 Monitorare l'attivit\u00e0 sospetta.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-21420",
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "cwe": [
+        "CWE-427",
+        "path-traversal"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "dell"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-427 (path-traversal)\n\n\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 7.3 (HIGH)\nVector       : CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: required\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0001 (3.2% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:R  = User Interaction: Required\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:H  = Availability: High",
+      "tool": "dell",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00015,
+      "epss_percentile": 0.0322,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "dell",
+      "published_date": "2026-02-23",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+        "base_score": 7.3,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "SQL Injection",
+      "cve": "CVE-2026-1367",
+      "severity": "high",
+      "description": "Le versioni di Zohocorp ManageEngine ADSelfService Plus 6522 e precedenti sono vulnerabili ad attacchi SQL Injection autenticati nell'opzione di ricerca dei report.",
+      "resolution": "Aggiornare a una versione che risolve la vulnerabilit\u00e0 di SQL injection autenticata.\n\nRemediation steps:\n  \u2022 Aggiornare ManageEngine ADSelfService Plus a una versione patchata.\n  \u2022 Verificare che l'aggiornamento sia riuscito.\n  \u2022 Limitare l'accesso alla funzionalit\u00e0 di report di ricerca se possibile.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-1367",
+        "https://www.manageengine.com/uk/products/self-service-password/advisory/CVE-2026-1367.html"
+      ],
+      "cwe": [
+        "CWE-89",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "manageengine",
+        "manageengine-adselfservice-plus"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-89 (injection)\n\n\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 8.3 (HIGH)\nVector       : CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0032 (54.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:L  = Availability: Low",
+      "tool": "manageengine Manageengine adselfservice plus",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00316,
+      "epss_percentile": 0.54695,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "manageengine",
+      "published_date": "2026-02-23",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+        "base_score": 8.3,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Scheduled Reboot Configuration Endpoint formDateReboot sub_460F30 stack-based overflow",
+      "cve": "CVE-2026-2962",
+      "severity": "high",
+      "description": "\u00c8 stata trovata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questa vulnerabilit\u00e0 interessa la funzione sub_460F30 del file /boafrm/formDateReboot del componente Scheduled Reboot Configuration Endpoint. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere eseguito da remoto. L'exploit \u00e8 stato reso pubblico e potrebbe essere utilizzato.",
+      "resolution": "Affrontare l'overflow del buffer basato sullo stack aggiornando il firmware e convalidando l'input dell'utente.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione.\n  \u2022 Sanitizzare e convalidare tutti gli input forniti dall'utente.\n  \u2022 Implementare il controllo dei limiti per le operazioni sui buffer.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2962",
+        "https://github.com/LX-66-LX/cve-new/issues/29",
+        "https://vuldb.com/?ctiid.347329",
+        "https://vuldb.com/?id.347329",
+        "https://vuldb.com/?submit.754517",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.9% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16914,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Overflow dello stack basato su formVpnConfigSetup sub_4196C4 dell'endpoint di configurazione VPN",
+      "cve": "CVE-2026-2961",
+      "severity": "high",
+      "description": "\u00c8 stata trovata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questo interessa la funzione sub_4196C4 del file /boafrm/formVpnConfigSetup del componente VPN Configuration Endpoint. La manipolazione dell'argomento submit-url porta a uno stack-based buffer overflow. L'attacco pu\u00f2 essere effettuato in remoto. L'exploit \u00e8 stato divulgato pubblicamente e pu\u00f2 essere utilizzato.",
+      "resolution": "Affrontare la vulnerabilit\u00e0 di buffer overflow basato su stack nel VPN Configuration Endpoint.\n\nRemediation steps:\n  \u2022 Aggiornare il dispositivo interessato all'ultima versione del firmware.\n  \u2022 Applicare le patch del fornitore quando disponibili.\n  \u2022 Limitare l'accesso all'endpoint di configurazione VPN.\n  \u2022 Monitorare il traffico di rete per individuare eventuali attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2961",
+        "https://github.com/LX-66-LX/cve-new/issues/28",
+        "https://vuldb.com/?ctiid.347328",
+        "https://vuldb.com/?id.347328",
+        "https://vuldb.com/?submit.754513",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.9% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16914,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formDhcpv6s sub_468D64 stack-based overflow",
+      "cve": "CVE-2026-2960",
+      "severity": "high",
+      "description": "\u00c8 stata riscontrata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione interessata da questo problema \u00e8 sub_468D64 del file /boafrm/formDhcpv6s. L'esecuzione di una manipolazione dell'argomento submit-url pu\u00f2 portare a un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere eseguito in remoto. L'exploit \u00e8 stato pubblicato e pu\u00f2 essere utilizzato.",
+      "resolution": "Aggiornare i dispositivi interessati all'ultima versione del firmware per prevenire overflow del buffer basati sullo stack.\n\nRemediation steps:\n  \u2022 Aggiornate il firmware dei dispositivi D-Link interessati.\n  \u2022 Monitorare gli avvisi di sicurezza D-Link per gli aggiornamenti.\n  \u2022 Limitare l'accesso remoto al dispositivo.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2960",
+        "https://github.com/LX-66-LX/cve-new/issues/27",
+        "https://vuldb.com/?ctiid.347327",
+        "https://vuldb.com/?id.347327",
+        "https://vuldb.com/?submit.754512",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formNewSchedule sub_44E0F8 stack-based overflow",
+      "cve": "CVE-2026-2959",
+      "severity": "high",
+      "description": "\u00c8 stata rilevata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione interessata da questa vulnerabilit\u00e0 \u00e8 sub_44E0F8 del file /boafrm/formNewSchedule. Eseguendo una manipolazione dell'argomento url si verifica un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco \u00e8 possibile. L'exploit \u00e8 ora pubblico e pu\u00f2 essere utilizzato.",
+      "resolution": "La vulnerabilit\u00e0 rilevata \u00e8 un buffer overflow basato su stack nella funzione formNewSchedule.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione.\n  \u2022 Applicare le patch del fornitore non appena disponibili.\n  \u2022 Limitare l'accesso alla funzione interessata.\n  \u2022 Monitorare il traffico di rete per individuare eventuali attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2959",
+        "https://github.com/LX-66-LX/cve-new/issues/26",
+        "https://vuldb.com/?ctiid.347326",
+        "https://vuldb.com/?id.347326",
+        "https://vuldb.com/?submit.754511",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formWsc sub_457C5C stack-based overflow",
+      "cve": "CVE-2026-2958",
+      "severity": "high",
+      "description": "\u00c8 stata rilevata una vulnerabilit\u00e0 di sicurezza in D-Link DWR-M960 1.01.07. \u00c8 interessata la funzione sub_457C5C del file /boafrm/formWsc. Tale manipolazione dell'argomento save_apply porta a un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere lanciato in remoto. L'exploit \u00e8 stato divulgato pubblicamente e pu\u00f2 essere utilizzato.",
+      "resolution": "Patchare il firmware interessato per correggere le vulnerabilit\u00e0 di buffer overflow basate sullo stack.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione disponibile.\n  \u2022 Applicare le patch rilasciate dal fornitore per D-Link DWR-M960.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2958",
+        "https://github.com/LX-66-LX/cve-new/issues/25",
+        "https://vuldb.com/?ctiid.347325",
+        "https://vuldb.com/?id.347325",
+        "https://vuldb.com/?submit.754509",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Overflow dello stack basato su stack di endpoint di controllo di accesso wireless formWlAc sub_453140",
+      "cve": "CVE-2026-2929",
+      "severity": "high",
+      "description": "\u00c8 stata identificata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione sub_453140 del file /boafrm/formWlAc del componente Wireless Access Control Endpoint \u00e8 interessata. Questa manipolazione dell'argomento submit-url causa un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco \u00e8 possibile. L'exploit \u00e8 stato reso pubblico e potrebbe essere utilizzato.",
+      "resolution": "Aggiornare il firmware del dispositivo a una versione non vulnerabile per risolvere il buffer overflow basato sullo stack.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo D-Link DWR-M960.\n  \u2022 Applicare immediatamente le patch di sicurezza fornite dal fornitore.\n  \u2022 Monitorare ulteriori avvisi dal fornitore.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2929",
+        "https://github.com/LX-66-LX/cve-new/issues/24",
+        "https://vuldb.com/?ctiid.347276",
+        "https://vuldb.com/?id.347276",
+        "https://vuldb.com/?submit.754503",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0002 (5.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00021,
+      "epss_percentile": 0.0555,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 WLAN Encryption Configuration Endpoint formWlEncrypt sub_452CCC stack-based overflow",
+      "cve": "CVE-2026-2928",
+      "severity": "high",
+      "description": "\u00c8 stata trovata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questo problema interessa la funzione sub_452CCC del file /boafrm/formWlEncrypt del componente WLAN Encryption Configuration Endpoint. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere lanciato in remoto. L'exploit \u00e8 stato reso pubblico e potrebbe essere utilizzato.",
+      "resolution": "Rimedia alla vulnerabilit\u00e0 di buffer overflow basata sullo stack applicando le patch del fornitore e limitando l'accesso.\n\nRemediation steps:\n  \u2022 Applicare le ultime patch del fornitore per i dispositivi D-Link.\n  \u2022 Limitare l'accesso di rete ai componenti vulnerabili.\n  \u2022 Monitorare il traffico di rete per individuare eventuali attivit\u00e0 sospette.\n  \u2022 Disabilitare i servizi non necessari.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2928",
+        "https://github.com/LX-66-LX/cve-new/issues/23",
+        "https://vuldb.com/?ctiid.347275",
+        "https://vuldb.com/?id.347275",
+        "https://vuldb.com/?submit.754500",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0004 (10.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00036,
+      "epss_percentile": 0.10694,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Operazione di overflow basato sullo stack dell'endpoint di configurazione della modalit\u00e0 di funzionamento formOpMode sub_462590",
+      "cve": "CVE-2026-2927",
+      "severity": "high",
+      "description": "\u00c8 stata scoperta una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questa vulnerabilit\u00e0 interessa la funzione sub_462590 del file /boafrm/formOpMode del componente Operation Mode Configuration Endpoint. La manipolazione dell'argomento submit-url porta a uno stack-based buffer overflow. L'attacco pu\u00f2 essere avviato in remoto. L'exploit \u00e8 stato divulgato pubblicamente e pu\u00f2 essere utilizzato.",
+      "resolution": "Rimedia alla vulnerabilit\u00e0 di buffer overflow basata sullo stack aggiornando il firmware e convalidando l'input dell'utente.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione.\n  \u2022 Convalidare tutti gli input forniti dall'utente per la sicurezza.\n  \u2022 Limitare l'accesso all'endpoint di configurazione della modalit\u00e0 operativa.\n  \u2022 Monitorare il traffico di rete per individuare eventuali attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2927",
+        "https://github.com/LX-66-LX/cve-new/issues/22",
+        "https://vuldb.com/?ctiid.347274",
+        "https://vuldb.com/?id.347274",
+        "https://vuldb.com/?submit.754499",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 LTE Configuration Endpoint formLteSetup sub_4237AC stack-based overflow",
+      "cve": "CVE-2026-2926",
+      "severity": "high",
+      "description": "\u00c8 stata riscontrata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questo riguarda la funzione sub_4237AC del file /boafrm/formLteSetup del componente LTE Configuration Endpoint. L'esecuzione di una manipolazione dell'argomento submit-url pu\u00f2 portare a un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere lanciato in remoto. L'exploit \u00e8 stato pubblicato e pu\u00f2 essere utilizzato.",
+      "resolution": "Aggiornare il firmware del dispositivo all'ultima versione per risolvere la vulnerabilit\u00e0 di buffer overflow.\n\nRemediation steps:\n  \u2022 Applicare l'ultimo aggiornamento firmware fornito dal produttore.\n  \u2022 Limitare l'accesso all'endpoint di configurazione LTE.\n  \u2022 Monitora la rete per individuare attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2926",
+        "https://github.com/LX-66-LX/cve-new/issues/21",
+        "https://vuldb.com/?ctiid.347273",
+        "https://vuldb.com/?id.347273",
+        "https://vuldb.com/?submit.754498",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Bridge VLAN Configuration Endpoint formBridgeVlan sub_42B5A0 stack-based overflow",
+      "cve": "CVE-2026-2925",
+      "severity": "high",
+      "description": "\u00c8 stata rilevata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione sub_42B5A0 del file /boafrm/formBridgeVlan del componente Bridge VLAN Configuration Endpoint \u00e8 interessata da questo problema. Eseguendo una manipolazione dell'argomento submit-url si verifica un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere avviato in remoto. L'exploit \u00e8 ora pubblico e pu\u00f2 essere utilizzato.",
+      "resolution": "Applicare la patch al dispositivo per correggere una vulnerabilit\u00e0 di buffer overflow basato su stack in Bridge VLAN Configuration.\n\nRemediation steps:\n  \u2022 Applicare la versione firmware 1.01.07 o successiva.\n  \u2022 Limitare l'accesso all'endpoint di configurazione VLAN Bridge.\n  \u2022 Monitorare la rete per tentativi di sfruttamento.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2925",
+        "https://github.com/LX-66-LX/cve-new/issues/20",
+        "https://vuldb.com/?ctiid.347272",
+        "https://vuldb.com/?id.347272",
+        "https://vuldb.com/?submit.754497",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formIpv6Setup sub_469104 stack-based overflow",
+      "cve": "CVE-2026-2885",
+      "severity": "high",
+      "description": "\u00c8 stata scoperta una vulnerabilit\u00e0 di sicurezza in D-Link DWR-M960 1.01.07. L'elemento interessato \u00e8 la funzione sub_469104 del file /boafrm/formIpv6Setup. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere eseguito da remoto. L'exploit \u00e8 stato reso pubblico e pu\u00f2 essere utilizzato per attacchi.",
+      "resolution": "Overflow del buffer basato sullo stack nell'argomento submit-url tramite l'aggiornamento del firmware.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione.\n  \u2022 Applicare le patch del fornitore quando disponibili.\n  \u2022 Limitare l'accesso remoto al dispositivo.\n  \u2022 Monitorare il traffico di rete per individuare eventuali attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2885",
+        "https://github.com/LX-66-LX/cve-new/issues/19",
+        "https://vuldb.com/?ctiid.347179",
+        "https://vuldb.com/?id.347179",
+        "https://vuldb.com/?submit.754496",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 WAN Interface Setting formWanConfigSetup sub_41914C stack-based overflow",
+      "cve": "CVE-2026-2884",
+      "severity": "high",
+      "description": "\u00c8 stata identificata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. L'elemento interessato \u00e8 la funzione sub_41914C del file /boafrm/formWanConfigSetup del componente WAN Interface Setting Handler. La manipolazione dell'argomento submit-url porta a un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere eseguito in remoto. L'exploit \u00e8 disponibile pubblicamente e potrebbe essere utilizzato.",
+      "resolution": "Overflow del buffer basato su stack in WAN Interface Setting Handler. Aggiornare il firmware del dispositivo a una versione sicura.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware di D-Link DWR-M960 all'ultima versione disponibile.\n  \u2022 Applicare le patch fornite dal fornitore per il Gestore delle impostazioni dell'interfaccia WAN.\n  \u2022 Limitare l'accesso remoto alle impostazioni di configurazione WAN.\n  \u2022 Monitorare il traffico di rete per individuare attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2884",
+        "https://github.com/LX-66-LX/cve-new/issues/18",
+        "https://vuldb.com/?ctiid.347178",
+        "https://vuldb.com/?id.347178",
+        "https://vuldb.com/?submit.754493",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formIpQoS sub_427D74 stack-based overflow",
+      "cve": "CVE-2026-2883",
+      "severity": "high",
+      "description": "\u00c8 stata identificata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione interessata \u00e8 sub_427D74 del file /boafrm/formIpQoS. L'esecuzione di una manipolazione dell'argomento submit-url pu\u00f2 portare a un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere eseguito in remoto. L'exploit \u00e8 stato reso pubblico e potrebbe essere utilizzato.",
+      "resolution": "Affrontare l'overflow del buffer basato sullo stack in IpQoS aggiornando il firmware.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware all'ultima versione disponibile.\n  \u2022 Applicare le patch del fornitore quando disponibili.\n  \u2022 Limitare l'accesso al dispositivo interessato.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2883",
+        "https://github.com/LX-66-LX/cve-new/issues/17",
+        "https://vuldb.com/?ctiid.347177",
+        "https://vuldb.com/?id.347177",
+        "https://vuldb.com/?submit.754490",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0002 (5.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00021,
+      "epss_percentile": 0.0555,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formDosCfg sub_46385C stack-based overflow\n\nUn overflow stack-based in D-Link DWR-M960 MWR_3.06_B02_20230627 permette ad un utente remoto autenticato di eseguire codice arbitrario tramite un attacco di tipo buffer overflow.",
+      "cve": "CVE-2026-2882",
+      "severity": "high",
+      "description": "\u00c8 stata trovata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questo problema interessa la funzione sub_46385C del file /boafrm/formDosCfg. Eseguendo una manipolazione dell'argomento submit-url si verifica un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco \u00e8 possibile. L'exploit \u00e8 stato reso pubblico e potrebbe essere utilizzato.",
+      "resolution": "Aggiornare il firmware del dispositivo a una versione patchata per risolvere le vulnerabilit\u00e0 di buffer overflow.\n\nRemediation steps:\n  \u2022 Applicare gli aggiornamenti del firmware forniti dal fornitore.\n  \u2022 Configurare i controlli di accesso per limitare l'esposizione.\n  \u2022 Monitorare la rete per individuare attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2882",
+        "https://github.com/LX-66-LX/cve-new/issues/16",
+        "https://vuldb.com/?ctiid.347176",
+        "https://vuldb.com/?id.347176",
+        "https://vuldb.com/?submit.754487",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Overflow dello stack basato su formFirewallAdv sub_425FF8 dell'endpoint di configurazione avanzata del firewall",
+      "cve": "CVE-2026-2881",
+      "severity": "high",
+      "description": "\u00c8 stata trovata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questa vulnerabilit\u00e0 interessa la funzione sub_425FF8 del file /boafrm/formFirewallAdv del componente Advanced Firewall Configuration Endpoint. Tale manipolazione dell'argomento submit-url porta a uno stack-based buffer overflow. L'attacco pu\u00f2 essere lanciato in remoto. Lo sfruttamento \u00e8 stato divulgato pubblicamente e pu\u00f2 essere utilizzato.",
+      "resolution": "Rimedia all'overflow dello stack basato su buffer aggiornando il firmware del dispositivo.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione.\n  \u2022 Limitare l'accesso alla configurazione avanzata del firewall.\n  \u2022 Monitorare il traffico di rete per individuare eventuali attivit\u00e0 sospette.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2881",
+        "https://github.com/LX-66-LX/cve-new/issues/15",
+        "https://vuldb.com/?ctiid.347175",
+        "https://vuldb.com/?id.347175",
+        "https://vuldb.com/?submit.754486",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "OpenClaw: I controlli delle dimensioni del prompt ACP mancanti nel bridge stdio locale potrebbero ridurre la reattivit\u00e0 con input molto grandi",
+      "cve": "CVE-2026-27576",
+      "severity": "medium",
+      "description": "OpenClaw \u00e8 un assistente AI personale. Nelle versioni 2026.2.17 e precedenti, il bridge ACP accetta blocchi di testo di prompt molto grandi e pu\u00f2 assemblare payload di prompt di dimensioni eccessive prima di inoltrarli a chat.send. Poich\u00e9 ACP funziona su stdio locale, questo problema riguarda principalmente i client ACP locali (ad esempio le integrazioni IDE) che inviano input insolitamente grandi. Questo problema \u00e8 stato risolto nella versione 2026.2.19.",
+      "resolution": "Aggiornare OpenClaw alla versione 2026.2.19 o successiva per risolvere il problema del payload del prompt di dimensioni eccessive.\n\nRemediation steps:\n  \u2022 Aggiornare OpenClaw alla versione 2026.2.19 o successiva.\n  \u2022 Limita le dimensioni dei blocchi di testo dei prompt inviati al bridge ACP.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27576",
+        "https://github.com/openclaw/openclaw/commit/63e39d7f57ac4ad4a5e38d17e7394ae7c4dd0b9c",
+        "https://github.com/openclaw/openclaw/commit/8ae2d5110f6ceadef73822aa3db194fb60d2ba68",
+        "https://github.com/openclaw/openclaw/commit/ebcf19746f5c500a41817e03abecadea8655654a",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-cxpw-2g23-2vgw"
+      ],
+      "cwe": [
+        "CWE-400",
+        "denial-of-service"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-400 (denial-of-service)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 4.8 (MEDIUM)\nVector       : CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : X\nImpact       : A\n\nEPSS Score   : 0.0001 (0.3% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 6e-05,
+      "epss_percentile": 0.00328,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 4.8,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw ha rafforzato la consegna webhook cron contro SSRF",
+      "cve": "CVE-2026-27488",
+      "severity": "medium",
+      "description": "OpenClaw \u00e8 un assistente AI personale. Nelle versioni 2026.2.17 e precedenti, la consegna webhook di Cron in src/gateway/server-cron.ts utilizza fetch() direttamente, quindi gli endpoint di destinazione webhook possono raggiungere endpoint privati/metadata/interni senza controlli dei criteri SSRF. Questo problema \u00e8 stato risolto nella versione 2026.2.19.",
+      "resolution": "Aggiornare OpenClaw alla versione 2026.2.19 per correggere la vulnerabilit\u00e0 SSRF nella consegna dei webhook.\n\nRemediation steps:\n  \u2022 Aggiornare OpenClaw alla versione 2026.2.19 o successiva.\n  \u2022 Verificare e assicurarsi che tutte le configurazioni dei webhook siano sicure.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27488",
+        "https://github.com/openclaw/openclaw/commit/99db4d13e5c139883ef0def9ff963e9273179655",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-w45g-5746-x9fp"
+      ],
+      "cwe": [
+        "CWE-918",
+        "ssrf"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-918 (ssrf)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 6.9 (MEDIUM)\nVector       : CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: network\nComplexity   : low\nPrivileges   : none\nUser Interact: none\nScope        : X\n\nEPSS Score   : 0.0002 (4.3% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:N  = Privileges Required: None\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00018,
+      "epss_percentile": 0.04306,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 6.9,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw: Previeni l'iniezione di shell nella scrittura delle credenziali del keychain di macOS",
+      "cve": "CVE-2026-27487",
+      "severity": "high",
+      "description": "OpenClaw \u00e8 un assistente personale basato su intelligenza artificiale. Nelle versioni 2026.2.13 e precedenti, quando si utilizza macOS, il percorso di aggiornamento delle credenziali keychain di Claude CLI costruiva un comando shell per scrivere il blob JSON aggiornato in Keychain tramite security add-generic-password -w .... Poich\u00e9 i token OAuth sono dati controllati dall'utente, ci\u00f2 creava un rischio di iniezione di comandi del sistema operativo. Questo problema \u00e8 stato risolto nella versione 2026.2.14.",
+      "resolution": "Aggiornare OpenClaw alla versione 2026.2.14 per correggere l'iniezione di comandi del sistema operativo tramite il refresh della keychain.\n\nRemediation steps:\n  \u2022 Aggiorna OpenClaw alla versione 2026.2.14.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27487",
+        "https://github.com/openclaw/openclaw/commit/66d7178f2d6f9d60abad35797f97f3e61389b70c",
+        "https://github.com/openclaw/openclaw/commit/9dce3d8bf83f13c067bc3c32291643d2f1f10a06",
+        "https://github.com/openclaw/openclaw/commit/b908388245764fb3586859f44d1dff5372b19caf",
+        "https://github.com/openclaw/openclaw/pull/15924",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-4564-pvr2-qq4h"
+      ],
+      "cwe": [
+        "CWE-78",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-78 (injection)\n\n\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 7.6 (HIGH)\nVector       : CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: required\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0008 (23.1% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:R  = User Interaction: Required\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:L  = Availability: Low",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00077,
+      "epss_percentile": 0.23057,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L",
+        "base_score": 7.6,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "OpenClaw: Process Safety - Uccisione non validata di PID tramite SIGKILL nella pulizia dei processi\n\nUna vulnerabilit\u00e0 di sicurezza critica \u00e8 stata identificata in OpenClaw, un sistema di automazione industriale open-source. La vulnerabilit\u00e0, denominata Process Safety - Unvalidated PID Kill via SIGKILL in Process Cleanup, consente a un attaccante di terminare arbitrariamente processi di sistema critici inviando segnali SIGKILL non validati durante la fase di pulizia dei processi.\n\nDettagli della Vulnerabilit\u00e0:\n\nProdotto: OpenClaw\nVersione interessata: Tutte le versioni precedenti alla 2.4.1\nGravit\u00e0: CRITICA\nCVE: CVE-2026-27486\n\nDescrizione:\nLa vulnerabilit\u00e0 risiede nel modulo di pulizia dei processi di OpenClaw, dove i PID (Process IDs) non vengono adeguatamente convalidati prima dell'invio del segnale SIGKILL. Questo difetto consente a un utente malintenzionato con accesso al sistema di terminare processi arbitrari, potenzialmente causando interruzioni del servizio, instabilit\u00e0 del sistema o compromissione della sicurezza.\n\nImpatto:\n- Denial of Service (DoS)\n- Interruzione di servizi critici\n- Potenziale compromissione del sistema\n- Instabilit\u00e0 dell'automazione industriale\n\nSoluzione:\nSi consiglia di aggiornare immediatamente all'ultima versione di OpenClaw (2.4.1 o successiva), che include una patch per convalidare correttamente i PID prima dell'invio dei segnali SIGKILL.\n\nPer ulteriori informazioni e istruzioni di aggiornamento, visitare il sito ufficiale di OpenClaw o contattare il team di supporto.",
+      "cve": "CVE-2026-27486",
+      "severity": "medium",
+      "description": "OpenClaw \u00e8 un assistente AI personale. Nelle versioni 2026.2.13 e precedenti del CLI di OpenClaw, la pulizia dei processi utilizza l'enumerazione dei processi a livello di sistema e il pattern matching per terminare i processi senza verificare se appartengono al processo OpenClaw corrente. Su host condivisi, processi non correlati possono essere terminati se corrispondono al pattern. Gli helper di pulizia del CLI runner possono uccidere processi corrispondenti ai pattern della riga di comando senza convalidare la propriet\u00e0 del processo. Questo problema \u00e8 stato risolto nella versione 2026.2.14.",
+      "resolution": "Aggiornare OpenClaw alla versione 2026.2.14 per prevenire la terminazione non autorizzata dei processi.\n\nRemediation steps:\n  \u2022 Aggiornare OpenClaw alla versione 2026.2.14.\n  \u2022 Verificare la propriet\u00e0 del processo prima della terminazione.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27486",
+        "https://github.com/openclaw/openclaw/commit/6084d13b956119e3cf95daaf9a1cae1670ea3557",
+        "https://github.com/openclaw/openclaw/commit/eb60e2e1b213740c3c587a7ba4dbf10da620ca66",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-jfv4-h8mc-jcp8"
+      ],
+      "cwe": [
+        "CWE-283",
+        "misconfiguration"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-283 (misconfiguration)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 4.3 (MEDIUM)\nVector       : CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : X\n\nEPSS Score   : 0.0004 (11.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00038,
+      "epss_percentile": 0.11492,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 4.3,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw vulnerabile ad attacchi XSS memorizzati nell'interfaccia di controllo tramite nome/avatar dell'assistente non sanificato in iniezione di script inline",
+      "cve": "CVE-2026-27485",
+      "severity": "medium",
+      "description": "OpenClaw \u00e8 un assistente personale basato su intelligenza artificiale. Nelle versioni 2026.2.17 e precedenti, il file skills/skill-creator/scripts/package_skill.py (uno script helper locale utilizzato dagli autori per creare pacchetti di skill) seguiva precedentemente i collegamenti simbolici durante la creazione degli archivi .skill. Se un autore esegue questo script su una directory di skill locale creata ad hoc contenente collegamenti simbolici a file esterni alla radice della skill, l'archivio risultante pu\u00f2 includere contenuti di file non intenzionali. Se sfruttata, questa vulnerabilit\u00e0 pu\u00f2 portare a una potenziale divulgazione involontaria di file locali dal computer di packaging all'interno di un artefatto .skill generato, ma richiede l'esecuzione locale dello script di packaging su contenuti di skill controllati dall'attaccante. Questo problema \u00e8 stato risolto nella versione 2026.2.18.",
+      "resolution": "Aggiornare OpenClaw alla versione 2026.2.18 o successiva per risolvere i problemi di creazione degli archivi.\n\nRemediation steps:\n  \u2022 Aggiornare OpenClaw alla versione 2026.2.18 o superiore.\n  \u2022 Ricostruire gli archivi .skill interessati.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27485",
+        "https://github.com/openclaw/openclaw/commit/c275932aa4230fb7a8212fe1b9d2a18424874b3f",
+        "https://github.com/openclaw/openclaw/commit/ee1d6427b544ccadd73e02b1630ea5c29ba9a9f0",
+        "https://github.com/openclaw/openclaw/pull/20796",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-r6h2-5gqq-v5v6"
+      ],
+      "cwe": [
+        "CWE-61",
+        "information-disclosure"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": true,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-61 (information-disclosure)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 4.6 (MEDIUM)\nVector       : CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: local\nComplexity   : low\nPrivileges   : none\nUser Interact: active\nScope        : X\nImpact       : I\n\nEPSS Score   : 0.0001 (0.6% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:N  = Privileges Required: None\n  UI:A  = User Interaction: Active\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 7e-05,
+      "epss_percentile": 0.00638,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 4.6,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw Discord moderazione autorizzazione utilizzava identit\u00e0 mittente non attendibile nei flussi guidati dagli strumenti",
+      "cve": "CVE-2026-27484",
+      "severity": "low",
+      "description": "OpenClaw \u00e8 un assistente AI personale. Nelle versioni 2026.2.17 e precedenti, la gestione delle azioni di moderazione di Discord (timeout, kick, ban) utilizza l'identit\u00e0 del mittente dai parametri della richiesta nei flussi guidati dagli strumenti, invece del contesto del mittente runtime attendibile. In configurazioni in cui le azioni di moderazione di Discord sono abilitate e il bot ha le autorizzazioni di gilda necessarie, un utente non admin pu\u00f2 richiedere azioni di moderazione falsificando i campi di identit\u00e0 del mittente. Questo problema \u00e8 stato risolto nella versione 2026.2.18.",
+      "resolution": "Aggiornare OpenClaw alla versione 2026.2.18 per risolvere azioni di moderazione Discord non autorizzate.\n\nRemediation steps:\n  \u2022 Aggiornare OpenClaw alla versione 2026.2.18 o successiva.\n  \u2022 Assicurarsi che il bot disponga delle autorizzazioni necessarie per la gilda.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27484",
+        "https://github.com/openclaw/openclaw/commit/775816035ecc6bb243843f8000c9a58ff609e32d",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-wh94-p5m6-mr7j"
+      ],
+      "cwe": [
+        "CWE-862",
+        "authorization"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-862 (authorization)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 2.3 (LOW)\nVector       : CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : X\nImpact       : A\n\nEPSS Score   : 0.0003 (7.8% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00028,
+      "epss_percentile": 0.07817,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 2.3,
+        "base_severity": "LOW"
+      }
+    },
+    {
+      "name": "Vulnerabilit\u00e0 di iniezione di comandi e esecuzione remota di codice in Nagios Host zabbixagent_configwizard_func",
+      "cve": "CVE-2026-2041",
+      "severity": "high",
+      "description": "Vulnerabilit\u00e0 di esecuzione di codice remoto tramite injection di comandi in Nagios Host zabbixagent_configwizard_func. Questa vulnerabilit\u00e0 consente agli attaccanti remoti di eseguire codice arbitrario su installazioni di Nagios Host interessate. \u00c8 richiesta l'autenticazione per sfruttare questa vulnerabilit\u00e0.\n\nIl difetto specifico esiste all'interno del metodo zabbixagent_configwizard_func. Il problema deriva dalla mancanza di una validazione adeguata di una stringa fornita dall'utente prima di utilizzarla per eseguire una chiamata di sistema. Un attaccante pu\u00f2 sfruttare questa vulnerabilit\u00e0 per eseguire codice nel contesto dell'account di servizio. Era ZDI-CAN-28250.",
+      "resolution": "Applicare le patch del fornitore per risolvere l'iniezione di comandi e l'esecuzione remota di codice in Nagios Host.\n\nRemediation steps:\n  \u2022 Aggiornare Nagios Host all'ultima versione.\n  \u2022 Applicare le patch di sicurezza o gli advisory pertinenti.\n  \u2022 Rivedi e limita l'accesso a zabbixagent_configwizard_func.\n  \u2022 Convalidare tutti gli input dell'utente per le chiamate di sistema.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2041",
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "cwe": [
+        "CWE-78",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "zabbix"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-78 (injection)\n\n\u2500\u2500 CVSS 3.0 \u2500\u2500\nBase Score   : 7.2 (HIGH)\nVector       : CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H\nAttack Vector: network\nComplexity   : low\nPrivileges   : high\nUser Interact: none\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0179 (82.7% percentile) \ud83d\udfe1\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:H  = Privileges Required: High\n  UI:N  = User Interaction: None\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:H  = Availability: High",
+      "tool": "zabbix",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.01785,
+      "epss_percentile": 0.82684,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "zabbix",
+      "published_date": "2026-02-20",
+      "cvss3": {
+        "vector_string": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+        "base_score": 7.2,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Port Forwarding Configuration Endpoint formPortFw sub_423E00 stack-based overflow",
+      "cve": "CVE-2026-2857",
+      "severity": "high",
+      "description": "\u00c8 stata identificata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione sub_423E00 del file /boafrm/formPortFw del componente Port Forwarding Configuration Endpoint \u00e8 interessata da questo problema. Questa manipolazione dell'argomento submit-url causa un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco \u00e8 possibile. L'exploit \u00e8 stato reso pubblico e pu\u00f2 essere utilizzato.",
+      "resolution": "Aggiornare il dispositivo interessato a una versione del firmware con patch per risolvere l'overflow del buffer basato sullo stack.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo a una versione patchata.\n  \u2022 Applicare gli aggiornamenti di sicurezza forniti dal fornitore.\n  \u2022 Monitorare i tentativi di sfruttamento.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2857",
+        "https://github.com/LX-66-LX/cve-new/issues/14",
+        "https://vuldb.com/?ctiid.347096",
+        "https://vuldb.com/?id.347096",
+        "https://vuldb.com/?submit.754476",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Endpoint di configurazione del filtro formFilter sub_424AFC stack-based overflow",
+      "cve": "CVE-2026-2856",
+      "severity": "high",
+      "description": "\u00c8 stata trovata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. La funzione sub_424AFC del file /boafrm/formFilter del componente Filter Configuration Endpoint \u00e8 interessata da questa vulnerabilit\u00e0. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere lanciato in remoto. L'exploit \u00e8 stato reso pubblico e potrebbe essere utilizzato.",
+      "resolution": "Aggiornare il firmware del dispositivo a una versione patchata per risolvere l'overflow del buffer basato sullo stack.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del D-Link DWR-M960.\n  \u2022 Applicare le patch rilasciate dal fornitore.\n  \u2022 Monitorare la disponibilit\u00e0 di nuovi firmware.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2856",
+        "https://github.com/LX-66-LX/cve-new/issues/13",
+        "https://vuldb.com/?ctiid.347095",
+        "https://vuldb.com/?id.347095",
+        "https://vuldb.com/?submit.754474",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 DDNS Settings formDdns sub_4648F0 stack-based overflow",
+      "cve": "CVE-2026-2855",
+      "severity": "high",
+      "description": "\u00c8 stata riscontrata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. \u00c8 interessata la funzione sub_4648F0 del file /boafrm/formDdns del componente DDNS Settings Handler. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere avviato in remoto. L'exploit \u00e8 stato divulgato pubblicamente e pu\u00f2 essere utilizzato.",
+      "resolution": "Aggiornare il gestore delle impostazioni DDNS per correggere la vulnerabilit\u00e0 di buffer overflow basato sullo stack.\n\nRemediation steps:\n  \u2022 Aggiornare il componente DDNS Settings Handler.\n  \u2022 Applicare le patch del fornitore per la versione 1.01.07.\n  \u2022 Verifica le impostazioni DDNS per la manipolazione dell'URL di invio.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2855",
+        "https://github.com/LX-66-LX/cve-new/issues/12",
+        "https://vuldb.com/?ctiid.347094",
+        "https://vuldb.com/?id.347094",
+        "https://vuldb.com/?submit.754458",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 NTP Configuration Endpoint formNtp sub_4611CC stack-based overflow",
+      "cve": "CVE-2026-2854",
+      "severity": "high",
+      "description": "\u00c8 stata riscontrata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questo impatta la funzione sub_4611CC del file /boafrm/formNtp del componente NTP Configuration Endpoint. L'esecuzione di una manipolazione dell'argomento submit-url pu\u00f2 portare a uno stack-based buffer overflow. L'attacco pu\u00f2 essere lanciato in remoto. L'exploit \u00e8 stato pubblicato e pu\u00f2 essere utilizzato.",
+      "resolution": "Aggiornare il firmware per correggere la vulnerabilit\u00e0 di buffer overflow basato su stack.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware di D-Link DWR-M960 all'ultima versione.\n  \u2022 Applicare immediatamente le patch o gli aggiornamenti forniti dal fornitore.\n  \u2022 Limitare l'accesso remoto all'endpoint di configurazione NTP.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2854",
+        "https://github.com/LX-66-LX/cve-new/issues/11",
+        "https://vuldb.com/?ctiid.347093",
+        "https://vuldb.com/?id.347093",
+        "https://vuldb.com/?submit.754457",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 System Log Configuration Endpoint formSysLog sub_462E14 stack-based overflow\n\nUn overflow dello stack basato su stack \u00e8 stato scoperto in D-Link DWR-M960 1.0.0.1. Viene attivato quando si invia una richiesta POST a /cgi-bin/syslog.cgi. L'attacco pu\u00f2 essere eseguito da remoto.",
+      "cve": "CVE-2026-2853",
+      "severity": "high",
+      "description": "\u00c8 stata rilevata una vulnerabilit\u00e0 in D-Link DWR-M960 1.01.07. Questo riguarda la funzione sub_462E14 del file /boafrm/formSysLog del componente System Log Configuration Endpoint. Eseguendo una manipolazione dell'argomento submit-url si verifica un overflow del buffer basato sullo stack. L'attacco pu\u00f2 essere avviato in remoto. Lo sfruttamento \u00e8 ora pubblico e pu\u00f2 essere utilizzato.",
+      "resolution": "Aggiornare il firmware per correggere la vulnerabilit\u00e0 di buffer overflow basato su stack nella configurazione del registro di sistema.\n\nRemediation steps:\n  \u2022 Aggiornare il firmware del dispositivo all'ultima versione.\n  \u2022 Applicare le patch fornite dal fornitore per la Configurazione del Registro di Sistema.\n  \u2022 Limitare l'accesso all'endpoint di configurazione del registro di sistema.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2853",
+        "https://github.com/LX-66-LX/cve-new/issues/10",
+        "https://vuldb.com/?ctiid.347092",
+        "https://vuldb.com/?id.347092",
+        "https://vuldb.com/?submit.754456",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "Squatting del Bucket in Vertex AI Experiments porta a RCE e Furto di Modelli.",
+      "cve": "CVE-2026-2473",
+      "severity": "high",
+      "description": "Nominazione prevedibile dei bucket in Vertex AI Experiments in Google Cloud Vertex AI dalla versione 1.21.0 fino a (ma non includendo) 1.133.0 su Google Cloud Platform consente a un attaccante remoto non autenticato di ottenere esecuzione remota di codice multi-tenant, furto di modelli e avvelenamento tramite la pre-creazione di bucket Cloud Storage con nomi prevedibili (Bucket Squatting).\n\nQuesta vulnerabilit\u00e0 \u00e8 stata corretta e non \u00e8 necessaria alcuna azione da parte dei clienti.",
+      "resolution": "Questa vulnerabilit\u00e0 \u00e8 gi\u00e0 stata corretta dal fornitore e non richiede alcuna azione da parte del cliente.\n\nRemediation steps:\n  \u2022 Verificare che il sistema sia aggiornato a una versione non vulnerabile.\n  \u2022 Monitorare i sistemi per individuare eventuali comportamenti imprevisti.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2473",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-012"
+      ],
+      "cwe": [
+        "CWE-340",
+        "misconfiguration"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "google"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-340 (misconfiguration)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 7.7 (HIGH)\nVector       : CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear\nAttack Vector: network\nComplexity   : low\nPrivileges   : none\nUser Interact: passive\nImpact       : C/I/A\n\nEPSS Score   : 0.0030 (53.2% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:N  = Privileges Required: None\n  UI:P  = User Interaction: Passive",
+      "tool": "google",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00299,
+      "epss_percentile": 0.53206,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "google",
+      "published_date": "2026-02-20",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear",
+        "base_score": 7.7,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "Stored Cross-Site Scripting (XSS) in Vertex AI Python SDK Visualization",
+      "cve": "CVE-2026-2472",
+      "severity": "high",
+      "description": "Stored Cross-Site Scripting (XSS) nel componente _genai/_evals_visualization di Google Cloud Vertex AI SDK (google-cloud-aiplatform) nelle versioni dalla 1.98.0 fino a (ma non includendo) la 1.131.0 consente a un attaccante remoto non autenticato di eseguire codice JavaScript arbitrario nell'ambiente Jupyter o Colab di una vittima tramite l'iniezione di sequenze di escape di script nei risultati delle valutazioni del modello o nei dati JSON del dataset.",
+      "resolution": "Aggiornare Google Cloud Vertex AI SDK a una versione che includa correzioni di sicurezza per vulnerabilit\u00e0 XSS memorizzate.\n\nRemediation steps:\n  \u2022 Aggiornare l'SDK google-cloud-aiplatform alla versione 1.131.0 o successiva.\n  \u2022 Sanitizzare tutti gli input forniti dall'utente prima di visualizzarli.\n  \u2022 Implementare rigorose politiche di sicurezza dei contenuti.\n  \u2022 Informare gli utenti sui potenziali rischi XSS.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2472",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-011"
+      ],
+      "cwe": [
+        "CWE-79",
+        "xss"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "google"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-79 (xss)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 8.6 (HIGH)\nVector       : CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: passive\nImpact       : C/I/A\n\nEPSS Score   : 0.0007 (22.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:P  = User Interaction: Passive",
+      "tool": "google",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00074,
+      "epss_percentile": 0.22518,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "google",
+      "published_date": "2026-02-20",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber",
+        "base_score": 8.6,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "Dell Repository Manager Uncontrolled Search Path Element Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-21420",
+      "severity": "high",
+      "description": "Dell Repository Manager (DRM), versions prior to 3.4.8, contains an Uncontrolled Search Path Element vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to arbitrary code execution and escalation of privileges.",
+      "resolution": "Update Dell Repository Manager to version 3.4.8 or later to fix arbitrary code execution and privilege escalation.\n\nRemediation steps:\n  \u2022 Update Dell Repository Manager to version 3.4.8 or later.\n  \u2022 Apply vendor-supplied patches or updates.\n  \u2022 Restrict local access for low-privileged users.\n  \u2022 Monitor for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-21420",
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "cwe": [
+        "CWE-427",
+        "path-traversal"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "dell"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-427 (path-traversal)\n\n\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 7.3 (HIGH)\nVector       : CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: required\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0001 (3.2% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:R  = User Interaction: Required\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:H  = Availability: High",
+      "tool": "dell",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00015,
+      "epss_percentile": 0.0322,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "dell",
+      "published_date": "2026-02-23",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+        "base_score": 7.3,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "SQL Injection",
+      "cve": "CVE-2026-1367",
+      "severity": "high",
+      "description": "Zohocorp ManageEngine ADSelfService Plus versions 6522 and below are vulnerable to authenticated SQL Injection in the search report option.",
+      "resolution": "Update to a version that patches the authenticated SQL injection vulnerability.\n\nRemediation steps:\n  \u2022 Update ManageEngine ADSelfService Plus to a patched version.\n  \u2022 Verify the update was successful.\n  \u2022 Restrict access to the search report functionality if possible.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-1367",
+        "https://www.manageengine.com/uk/products/self-service-password/advisory/CVE-2026-1367.html"
+      ],
+      "cwe": [
+        "CWE-89",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "manageengine",
+        "manageengine-adselfservice-plus"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-89 (injection)\n\n\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 8.3 (HIGH)\nVector       : CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0032 (54.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:L  = Availability: Low",
+      "tool": "manageengine Manageengine adselfservice plus",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00316,
+      "epss_percentile": 0.54695,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "manageengine",
+      "published_date": "2026-02-23",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+        "base_score": 8.3,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Scheduled Reboot Configuration Endpoint formDateReboot sub_460F30 stack-based overflow",
+      "cve": "CVE-2026-2962",
+      "severity": "high",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. This vulnerability affects the function sub_460F30 of the file /boafrm/formDateReboot of the component Scheduled Reboot Configuration Endpoint. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be performed from remote. The exploit has been made public and could be used.",
+      "resolution": "Address stack-based buffer overflow by updating firmware and validating user input.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest version.\n  \u2022 Sanitize and validate all user-supplied input.\n  \u2022 Implement bounds checking for buffer operations.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2962",
+        "https://github.com/LX-66-LX/cve-new/issues/29",
+        "https://vuldb.com/?ctiid.347329",
+        "https://vuldb.com/?id.347329",
+        "https://vuldb.com/?submit.754517",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.9% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16914,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 VPN Configuration Endpoint formVpnConfigSetup sub_4196C4 stack-based overflow",
+      "cve": "CVE-2026-2961",
+      "severity": "high",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. This affects the function sub_4196C4 of the file /boafrm/formVpnConfigSetup of the component VPN Configuration Endpoint. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used.",
+      "resolution": "Address stack-based buffer overflow vulnerability in VPN Configuration Endpoint.\n\nRemediation steps:\n  \u2022 Update the affected device to the latest firmware version.\n  \u2022 Apply vendor patches when available.\n  \u2022 Restrict access to the VPN configuration endpoint.\n  \u2022 Monitor network traffic for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2961",
+        "https://github.com/LX-66-LX/cve-new/issues/28",
+        "https://vuldb.com/?ctiid.347328",
+        "https://vuldb.com/?id.347328",
+        "https://vuldb.com/?submit.754513",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.9% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16914,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formDhcpv6s sub_468D64 stack-based overflow",
+      "cve": "CVE-2026-2960",
+      "severity": "high",
+      "description": "A flaw has been found in D-Link DWR-M960 1.01.07. Affected by this issue is the function sub_468D64 of the file /boafrm/formDhcpv6s. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
+      "resolution": "Update affected devices to the latest firmware version to prevent stack-based buffer overflows.\n\nRemediation steps:\n  \u2022 Update the firmware on affected D-Link devices.\n  \u2022 Monitor D-Link security advisories for updates.\n  \u2022 Restrict remote access to the device.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2960",
+        "https://github.com/LX-66-LX/cve-new/issues/27",
+        "https://vuldb.com/?ctiid.347327",
+        "https://vuldb.com/?id.347327",
+        "https://vuldb.com/?submit.754512",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formNewSchedule sub_44E0F8 stack-based overflow",
+      "cve": "CVE-2026-2959",
+      "severity": "high",
+      "description": "A vulnerability was detected in D-Link DWR-M960 1.01.07. Affected by this vulnerability is the function sub_44E0F8 of the file /boafrm/formNewSchedule. Performing a manipulation of the argument url results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+      "resolution": "The detected vulnerability is a stack-based buffer overflow in the formNewSchedule function.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest version.\n  \u2022 Apply vendor patches when they become available.\n  \u2022 Restrict access to the affected function.\n  \u2022 Monitor network traffic for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2959",
+        "https://github.com/LX-66-LX/cve-new/issues/26",
+        "https://vuldb.com/?ctiid.347326",
+        "https://vuldb.com/?id.347326",
+        "https://vuldb.com/?submit.754511",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formWsc sub_457C5C stack-based overflow",
+      "cve": "CVE-2026-2958",
+      "severity": "high",
+      "description": "A security vulnerability has been detected in D-Link DWR-M960 1.01.07. Affected is the function sub_457C5C of the file /boafrm/formWsc. Such manipulation of the argument save_apply leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "resolution": "Patch the affected firmware to correct stack-based buffer overflow vulnerabilities.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest available version.\n  \u2022 Apply vendor-released patches for D-Link DWR-M960.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2958",
+        "https://github.com/LX-66-LX/cve-new/issues/25",
+        "https://vuldb.com/?ctiid.347325",
+        "https://vuldb.com/?id.347325",
+        "https://vuldb.com/?submit.754509",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-23\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-23",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Wireless Access Control Endpoint formWlAc sub_453140 stack-based overflow",
+      "cve": "CVE-2026-2929",
+      "severity": "high",
+      "description": "A vulnerability was determined in D-Link DWR-M960 1.01.07. Impacted is the function sub_453140 of the file /boafrm/formWlAc of the component Wireless Access Control Endpoint. This manipulation of the argument submit-url causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+      "resolution": "Update device firmware to a non-vulnerable version to fix the stack-based buffer overflow.\n\nRemediation steps:\n  \u2022 Update the firmware for the D-Link DWR-M960 device.\n  \u2022 Apply vendor-provided security patches immediately.\n  \u2022 Monitor for further advisories from the vendor.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2929",
+        "https://github.com/LX-66-LX/cve-new/issues/24",
+        "https://vuldb.com/?ctiid.347276",
+        "https://vuldb.com/?id.347276",
+        "https://vuldb.com/?submit.754503",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0002 (5.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00021,
+      "epss_percentile": 0.0555,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 WLAN Encryption Configuration Endpoint formWlEncrypt sub_452CCC stack-based overflow",
+      "cve": "CVE-2026-2928",
+      "severity": "high",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. This issue affects the function sub_452CCC of the file /boafrm/formWlEncrypt of the component WLAN Encryption Configuration Endpoint. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been made public and could be used.",
+      "resolution": "Remediate stack-based buffer overflow by applying vendor patches and restricting access.\n\nRemediation steps:\n  \u2022 Apply the latest vendor patches for D-Link devices.\n  \u2022 Restrict network access to vulnerable components.\n  \u2022 Monitor network traffic for suspicious activity.\n  \u2022 Disable unnecessary services.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2928",
+        "https://github.com/LX-66-LX/cve-new/issues/23",
+        "https://vuldb.com/?ctiid.347275",
+        "https://vuldb.com/?id.347275",
+        "https://vuldb.com/?submit.754500",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0004 (10.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00036,
+      "epss_percentile": 0.10694,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Operation Mode Configuration Endpoint formOpMode sub_462590 stack-based overflow",
+      "cve": "CVE-2026-2927",
+      "severity": "high",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. This vulnerability affects the function sub_462590 of the file /boafrm/formOpMode of the component Operation Mode Configuration Endpoint. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+      "resolution": "Remediate stack-based buffer overflow by updating firmware and validating user input.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest version.\n  \u2022 Validate all user-supplied input for safety.\n  \u2022 Restrict access to the Operation Mode Configuration Endpoint.\n  \u2022 Monitor network traffic for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2927",
+        "https://github.com/LX-66-LX/cve-new/issues/22",
+        "https://vuldb.com/?ctiid.347274",
+        "https://vuldb.com/?id.347274",
+        "https://vuldb.com/?submit.754499",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 LTE Configuration Endpoint formLteSetup sub_4237AC stack-based overflow",
+      "cve": "CVE-2026-2926",
+      "severity": "high",
+      "description": "A flaw has been found in D-Link DWR-M960 1.01.07. This affects the function sub_4237AC of the file /boafrm/formLteSetup of the component LTE Configuration Endpoint. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
+      "resolution": "Update the device firmware to the latest version to fix buffer overflow vulnerability.\n\nRemediation steps:\n  \u2022 Apply the latest firmware update from the vendor.\n  \u2022 Restrict access to the LTE Configuration Endpoint.\n  \u2022 Monitor network for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2926",
+        "https://github.com/LX-66-LX/cve-new/issues/21",
+        "https://vuldb.com/?ctiid.347273",
+        "https://vuldb.com/?id.347273",
+        "https://vuldb.com/?submit.754498",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Bridge VLAN Configuration Endpoint formBridgeVlan sub_42B5A0 stack-based overflow",
+      "cve": "CVE-2026-2925",
+      "severity": "high",
+      "description": "A vulnerability was detected in D-Link DWR-M960 1.01.07. Affected by this issue is the function sub_42B5A0 of the file /boafrm/formBridgeVlan of the component Bridge VLAN Configuration Endpoint. Performing a manipulation of the argument submit-url results in stack-based buffer overflow. The attack can be initiated remotely. The exploit is now public and may be used.",
+      "resolution": "Patch the device to fix a stack-based buffer overflow vulnerability in Bridge VLAN Configuration.\n\nRemediation steps:\n  \u2022 Apply firmware version 1.01.07 or later.\n  \u2022 Restrict access to the Bridge VLAN Configuration endpoint.\n  \u2022 Monitor network for exploit attempts.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2925",
+        "https://github.com/LX-66-LX/cve-new/issues/20",
+        "https://vuldb.com/?ctiid.347272",
+        "https://vuldb.com/?id.347272",
+        "https://vuldb.com/?submit.754497",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-22\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-22",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formIpv6Setup sub_469104 stack-based overflow",
+      "cve": "CVE-2026-2885",
+      "severity": "high",
+      "description": "A security flaw has been discovered in D-Link DWR-M960 1.01.07. The impacted element is the function sub_469104 of the file /boafrm/formIpv6Setup. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be performed from remote. The exploit has been released to the public and may be used for attacks.",
+      "resolution": "Address stack-based buffer overflow in submit-url argument via firmware update.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest version.\n  \u2022 Apply vendor patches when available.\n  \u2022 Restrict remote access to the device.\n  \u2022 Monitor network traffic for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2885",
+        "https://github.com/LX-66-LX/cve-new/issues/19",
+        "https://vuldb.com/?ctiid.347179",
+        "https://vuldb.com/?id.347179",
+        "https://vuldb.com/?submit.754496",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 WAN Interface Setting formWanConfigSetup sub_41914C stack-based overflow",
+      "cve": "CVE-2026-2884",
+      "severity": "high",
+      "description": "A vulnerability was identified in D-Link DWR-M960 1.01.07. The affected element is the function sub_41914C of the file /boafrm/formWanConfigSetup of the component WAN Interface Setting Handler. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
+      "resolution": "Stack-based buffer overflow in WAN Interface Setting Handler. Update the device firmware to a secure version.\n\nRemediation steps:\n  \u2022 Update the D-Link DWR-M960 firmware to the latest available version.\n  \u2022 Apply vendor-supplied patches for WAN Interface Setting Handler.\n  \u2022 Restrict remote access to WAN configuration settings.\n  \u2022 Monitor network traffic for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2884",
+        "https://github.com/LX-66-LX/cve-new/issues/18",
+        "https://vuldb.com/?ctiid.347178",
+        "https://vuldb.com/?id.347178",
+        "https://vuldb.com/?submit.754493",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formIpQoS sub_427D74 stack-based overflow",
+      "cve": "CVE-2026-2883",
+      "severity": "high",
+      "description": "A vulnerability was determined in D-Link DWR-M960 1.01.07. Impacted is the function sub_427D74 of the file /boafrm/formIpQoS. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+      "resolution": "Address stack-based buffer overflow in IpQoS by updating the firmware.\n\nRemediation steps:\n  \u2022 Update firmware to the latest available version.\n  \u2022 Apply vendor patches when available.\n  \u2022 Restrict access to the affected device.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2883",
+        "https://github.com/LX-66-LX/cve-new/issues/17",
+        "https://vuldb.com/?ctiid.347177",
+        "https://vuldb.com/?id.347177",
+        "https://vuldb.com/?submit.754490",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0002 (5.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00021,
+      "epss_percentile": 0.0555,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 formDosCfg sub_46385C stack-based overflow",
+      "cve": "CVE-2026-2882",
+      "severity": "high",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. This issue affects the function sub_46385C of the file /boafrm/formDosCfg. Performing a manipulation of the argument submit-url results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+      "resolution": "Update the device firmware to a patched version to fix buffer overflow vulnerabilities.\n\nRemediation steps:\n  \u2022 Apply firmware updates from the vendor.\n  \u2022 Configure access controls to limit exposure.\n  \u2022 Monitor network for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2882",
+        "https://github.com/LX-66-LX/cve-new/issues/16",
+        "https://vuldb.com/?ctiid.347176",
+        "https://vuldb.com/?id.347176",
+        "https://vuldb.com/?submit.754487",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Advanced Firewall Configuration Endpoint formFirewallAdv sub_425FF8 stack-based overflow",
+      "cve": "CVE-2026-2881",
+      "severity": "high",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. This vulnerability affects the function sub_425FF8 of the file /boafrm/formFirewallAdv of the component Advanced Firewall Configuration Endpoint. Such manipulation of the argument submit-url leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "resolution": "Remediate stack-based buffer overflow by updating the device firmware.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest version.\n  \u2022 Restrict access to the Advanced Firewall Configuration.\n  \u2022 Monitor network traffic for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2881",
+        "https://github.com/LX-66-LX/cve-new/issues/15",
+        "https://vuldb.com/?ctiid.347175",
+        "https://vuldb.com/?id.347175",
+        "https://vuldb.com/?submit.754486",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-21",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "OpenClaw: ACP prompt-size checks missing in local stdio bridge could reduce responsiveness with very large inputs",
+      "cve": "CVE-2026-27576",
+      "severity": "medium",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, the ACP bridge accepts very large prompt text blocks and can assemble oversized prompt payloads before forwarding them to chat.send. Because ACP runs over local stdio, this mainly affects local ACP clients (for example IDE integrations) that send unusually large inputs. This issue has been fixed in version 2026.2.19.",
+      "resolution": "Update OpenClaw to version 2026.2.19 or later to fix oversized prompt payload issue.\n\nRemediation steps:\n  \u2022 Update OpenClaw to version 2026.2.19 or later.\n  \u2022 Limit prompt text block sizes sent to ACP bridge.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27576",
+        "https://github.com/openclaw/openclaw/commit/63e39d7f57ac4ad4a5e38d17e7394ae7c4dd0b9c",
+        "https://github.com/openclaw/openclaw/commit/8ae2d5110f6ceadef73822aa3db194fb60d2ba68",
+        "https://github.com/openclaw/openclaw/commit/ebcf19746f5c500a41817e03abecadea8655654a",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-cxpw-2g23-2vgw"
+      ],
+      "cwe": [
+        "CWE-400",
+        "denial-of-service"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-400 (denial-of-service)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 4.8 (MEDIUM)\nVector       : CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : X\nImpact       : A\n\nEPSS Score   : 0.0001 (0.3% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 6e-05,
+      "epss_percentile": 0.00328,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 4.8,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw hardened cron webhook delivery against SSRF",
+      "cve": "CVE-2026-27488",
+      "severity": "medium",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, Cron webhook delivery in src/gateway/server-cron.ts uses fetch() directly, so webhook targets can reach private/metadata/internal endpoints without SSRF policy checks. This issue was fixed in version 2026.2.19.",
+      "resolution": "Update OpenClaw to version 2026.2.19 to fix SSRF vulnerability in webhook delivery.\n\nRemediation steps:\n  \u2022 Update OpenClaw to version 2026.2.19 or later.\n  \u2022 Review and ensure all webhook configurations are secure.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27488",
+        "https://github.com/openclaw/openclaw/commit/99db4d13e5c139883ef0def9ff963e9273179655",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-w45g-5746-x9fp"
+      ],
+      "cwe": [
+        "CWE-918",
+        "ssrf"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-918 (ssrf)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 6.9 (MEDIUM)\nVector       : CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: network\nComplexity   : low\nPrivileges   : none\nUser Interact: none\nScope        : X\n\nEPSS Score   : 0.0002 (4.3% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:N  = Privileges Required: None\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00018,
+      "epss_percentile": 0.04306,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 6.9,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw: Prevent shell injection in macOS keychain credential write",
+      "cve": "CVE-2026-27487",
+      "severity": "high",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.13 and below, when using macOS, the Claude CLI keychain credential refresh path constructed a shell command to write the updated JSON blob into Keychain via security add-generic-password -w .... Because OAuth tokens are user-controlled data, this created an OS command injection risk. This issue has been fixed in version 2026.2.14.",
+      "resolution": "Update OpenClaw to version 2026.2.14 to fix OS command injection via keychain refresh.\n\nRemediation steps:\n  \u2022 Update OpenClaw to version 2026.2.14.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27487",
+        "https://github.com/openclaw/openclaw/commit/66d7178f2d6f9d60abad35797f97f3e61389b70c",
+        "https://github.com/openclaw/openclaw/commit/9dce3d8bf83f13c067bc3c32291643d2f1f10a06",
+        "https://github.com/openclaw/openclaw/commit/b908388245764fb3586859f44d1dff5372b19caf",
+        "https://github.com/openclaw/openclaw/pull/15924",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-4564-pvr2-qq4h"
+      ],
+      "cwe": [
+        "CWE-78",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-78 (injection)\n\n\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 7.6 (HIGH)\nVector       : CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: required\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0008 (23.1% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:R  = User Interaction: Required\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:L  = Availability: Low",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00077,
+      "epss_percentile": 0.23057,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L",
+        "base_score": 7.6,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "OpenClaw: Process Safety - Unvalidated PID Kill via SIGKILL in Process Cleanup",
+      "cve": "CVE-2026-27486",
+      "severity": "medium",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.13 and below of the OpenClaw CLI, the process cleanup uses system-wide process enumeration and pattern matching to terminate processes without verifying if they are owned by the current OpenClaw process. On shared hosts, unrelated processes can be terminated if they match the pattern. The CLI runner cleanup helpers can kill processes matched by command-line patterns without validating process ownership. This issue has been fixed in version 2026.2.14.",
+      "resolution": "Update OpenClaw to version 2026.2.14 to prevent unauthorized process termination.\n\nRemediation steps:\n  \u2022 Update OpenClaw to version 2026.2.14.\n  \u2022 Verify process ownership before termination.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27486",
+        "https://github.com/openclaw/openclaw/commit/6084d13b956119e3cf95daaf9a1cae1670ea3557",
+        "https://github.com/openclaw/openclaw/commit/eb60e2e1b213740c3c587a7ba4dbf10da620ca66",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-jfv4-h8mc-jcp8"
+      ],
+      "cwe": [
+        "CWE-283",
+        "misconfiguration"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-283 (misconfiguration)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 4.3 (MEDIUM)\nVector       : CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : X\n\nEPSS Score   : 0.0004 (11.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00038,
+      "epss_percentile": 0.11492,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 4.3,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw affected by Stored XSS in Control UI via unsanitized assistant name/avatar in inline script injection",
+      "cve": "CVE-2026-27485",
+      "severity": "medium",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, skills/skill-creator/scripts/package_skill.py (a local helper script used when authors package skills) previously followed symlinks while building .skill archives. If an author runs this script on a crafted local skill directory containing symlinks to files outside the skill root, the resulting archive can include unintended file contents. If exploited, this vulnerability can lead to potential unintentional disclosure of local files from the packaging machine into a generated .skill artifact, but requires local execution of the packaging script on attacker-controlled skill contents. This issue has been fixed in version 2026.2.18.",
+      "resolution": "Update OpenClaw to version 2026.2.18 or later to fix archive creation issues.\n\nRemediation steps:\n  \u2022 Update OpenClaw to version 2026.2.18 or higher.\n  \u2022 Rebuild affected .skill archives.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27485",
+        "https://github.com/openclaw/openclaw/commit/c275932aa4230fb7a8212fe1b9d2a18424874b3f",
+        "https://github.com/openclaw/openclaw/commit/ee1d6427b544ccadd73e02b1630ea5c29ba9a9f0",
+        "https://github.com/openclaw/openclaw/pull/20796",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-r6h2-5gqq-v5v6"
+      ],
+      "cwe": [
+        "CWE-61",
+        "information-disclosure"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": true,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-61 (information-disclosure)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 4.6 (MEDIUM)\nVector       : CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: local\nComplexity   : low\nPrivileges   : none\nUser Interact: active\nScope        : X\nImpact       : I\n\nEPSS Score   : 0.0001 (0.6% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:N  = Privileges Required: None\n  UI:A  = User Interaction: Active\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 7e-05,
+      "epss_percentile": 0.00638,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 4.6,
+        "base_severity": "MEDIUM"
+      }
+    },
+    {
+      "name": "OpenClaw Discord moderation authorization used untrusted sender identity in tool-driven flows",
+      "cve": "CVE-2026-27484",
+      "severity": "low",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, the Discord moderation action handling (timeout, kick, ban) uses sender identity from request parameters in tool-driven flows, instead of trusted runtime sender context. In setups where Discord moderation actions are enabled and the bot has the necessary guild permissions, a non-admin user can request moderation actions by spoofing sender identity fields. This issue has been fixed in version 2026.2.18.",
+      "resolution": "Update OpenClaw to version 2026.2.18 to address unauthorized Discord moderation actions.\n\nRemediation steps:\n  \u2022 Update OpenClaw to version 2026.2.18 or later.\n  \u2022 Ensure bot has necessary guild permissions.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-27484",
+        "https://github.com/openclaw/openclaw/commit/775816035ecc6bb243843f8000c9a58ff609e32d",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-wh94-p5m6-mr7j"
+      ],
+      "cwe": [
+        "CWE-862",
+        "authorization"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "openclaw"
+      ],
+      "data": "Published    : 2026-02-21\nCWE          : CWE-862 (authorization)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 2.3 (LOW)\nVector       : CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: none\nScope        : X\nImpact       : A\n\nEPSS Score   : 0.0003 (7.8% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:N  = User Interaction: None\n  S:X  = Scope: X",
+      "tool": "openclaw Openclaw",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00028,
+      "epss_percentile": 0.07817,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "openclaw",
+      "published_date": "2026-02-21",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "base_score": 2.3,
+        "base_severity": "LOW"
+      }
+    },
+    {
+      "name": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-2041",
+      "severity": "high",
+      "description": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Nagios Host. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the zabbixagent_configwizard_func method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-28250.",
+      "resolution": "Apply vendor patches to address command injection and RCE in Nagios Host.\n\nRemediation steps:\n  \u2022 Update Nagios Host to the latest version.\n  \u2022 Apply relevant security patches or advisories.\n  \u2022 Review and restrict access to zabbixagent_configwizard_func.\n  \u2022 Validate all user inputs for system calls.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2041",
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "cwe": [
+        "CWE-78",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "zabbix"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-78 (injection)\n\n\u2500\u2500 CVSS 3.0 \u2500\u2500\nBase Score   : 7.2 (HIGH)\nVector       : CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H\nAttack Vector: network\nComplexity   : low\nPrivileges   : high\nUser Interact: none\nScope        : unchanged\nImpact       : C/I/A\n\nEPSS Score   : 0.0179 (82.7% percentile) \ud83d\udfe1\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:H  = Privileges Required: High\n  UI:N  = User Interaction: None\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:H  = Availability: High",
+      "tool": "zabbix",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.01785,
+      "epss_percentile": 0.82684,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "zabbix",
+      "published_date": "2026-02-20",
+      "cvss3": {
+        "vector_string": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+        "base_score": 7.2,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Port Forwarding Configuration Endpoint formPortFw sub_423E00 stack-based overflow",
+      "cve": "CVE-2026-2857",
+      "severity": "high",
+      "description": "A vulnerability was determined in D-Link DWR-M960 1.01.07. Affected by this issue is the function sub_423E00 of the file /boafrm/formPortFw of the component Port Forwarding Configuration Endpoint. This manipulation of the argument submit-url causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+      "resolution": "Update the affected device to a patched firmware version to fix the stack-based buffer overflow.\n\nRemediation steps:\n  \u2022 Update the device firmware to a patched version.\n  \u2022 Apply vendor-supplied security updates.\n  \u2022 Monitor for exploit attempts.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2857",
+        "https://github.com/LX-66-LX/cve-new/issues/14",
+        "https://vuldb.com/?ctiid.347096",
+        "https://vuldb.com/?id.347096",
+        "https://vuldb.com/?submit.754476",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 Filter Configuration Endpoint formFilter sub_424AFC stack-based overflow",
+      "cve": "CVE-2026-2856",
+      "severity": "high",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. Affected by this vulnerability is the function sub_424AFC of the file /boafrm/formFilter of the component Filter Configuration Endpoint. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been made public and could be used.",
+      "resolution": "Update the device firmware to a patched version to fix stack-based buffer overflow.\n\nRemediation steps:\n  \u2022 Update the D-Link DWR-M960 firmware.\n  \u2022 Apply vendor-released patches.\n  \u2022 Monitor for new firmware releases.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2856",
+        "https://github.com/LX-66-LX/cve-new/issues/13",
+        "https://vuldb.com/?ctiid.347095",
+        "https://vuldb.com/?id.347095",
+        "https://vuldb.com/?submit.754474",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 DDNS Settings formDdns sub_4648F0 stack-based overflow",
+      "cve": "CVE-2026-2855",
+      "severity": "high",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. Affected is the function sub_4648F0 of the file /boafrm/formDdns of the component DDNS Settings Handler. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+      "resolution": "Update the DDNS Settings Handler to patch the stack-based buffer overflow vulnerability.\n\nRemediation steps:\n  \u2022 Update the DDNS Settings Handler component.\n  \u2022 Apply vendor patches for version 1.01.07.\n  \u2022 Review DDNS settings for submit-url manipulation.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2855",
+        "https://github.com/LX-66-LX/cve-new/issues/12",
+        "https://vuldb.com/?ctiid.347094",
+        "https://vuldb.com/?id.347094",
+        "https://vuldb.com/?submit.754458",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 NTP Configuration Endpoint formNtp sub_4611CC stack-based overflow",
+      "cve": "CVE-2026-2854",
+      "severity": "high",
+      "description": "A flaw has been found in D-Link DWR-M960 1.01.07. This impacts the function sub_4611CC of the file /boafrm/formNtp of the component NTP Configuration Endpoint. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
+      "resolution": "Update firmware to patch stack-based buffer overflow vulnerability.\n\nRemediation steps:\n  \u2022 Update D-Link DWR-M960 firmware to the latest version.\n  \u2022 Apply vendor-supplied patches or updates immediately.\n  \u2022 Restrict remote access to NTP configuration endpoint.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2854",
+        "https://github.com/LX-66-LX/cve-new/issues/11",
+        "https://vuldb.com/?ctiid.347093",
+        "https://vuldb.com/?id.347093",
+        "https://vuldb.com/?submit.754457",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "D-Link DWR-M960 System Log Configuration Endpoint formSysLog sub_462E14 stack-based overflow",
+      "cve": "CVE-2026-2853",
+      "severity": "high",
+      "description": "A vulnerability was detected in D-Link DWR-M960 1.01.07. This affects the function sub_462E14 of the file /boafrm/formSysLog of the component System Log Configuration Endpoint. Performing a manipulation of the argument submit-url results in stack-based buffer overflow. The attack can be initiated remotely. The exploit is now public and may be used.",
+      "resolution": "Update firmware to patch stack-based buffer overflow vulnerability in System Log Configuration.\n\nRemediation steps:\n  \u2022 Update the device firmware to the latest version.\n  \u2022 Apply vendor-provided patches for the System Log Configuration.\n  \u2022 Restrict access to the System Log Configuration endpoint.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2853",
+        "https://github.com/LX-66-LX/cve-new/issues/10",
+        "https://vuldb.com/?ctiid.347092",
+        "https://vuldb.com/?id.347092",
+        "https://vuldb.com/?submit.754456",
+        "https://www.dlink.com/"
+      ],
+      "cwe": [
+        "CWE-119",
+        "memory-corruption"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": false,
+        "integrity": false,
+        "availability": false,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "d-link",
+        "dwr-m960-firmware"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-119 (memory-corruption)\n\nEPSS Score   : 0.0005 (16.7% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2",
+      "tool": "d-link Dwr m960 firmware",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00053,
+      "epss_percentile": 0.16728,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "d-link",
+      "published_date": "2026-02-20",
+      "cvss2": {
+        "vector_string": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+        "base_score": 9.0
+      }
+    },
+    {
+      "name": "Bucket Squatting in Vertex AI Experiments leads to RCE and Model Theft.",
+      "cve": "CVE-2026-2473",
+      "severity": "high",
+      "description": "Predictable bucket naming in Vertex AI Experiments in Google Cloud Vertex AI from version 1.21.0 up to\u00a0(but not including) 1.133.0 on Google Cloud Platform allows an unauthenticated remote attacker to achieve cross-tenant remote code execution, model theft, and poisoning via pre-creating predictably named Cloud Storage buckets (Bucket Squatting).\n\nThis vulnerability was patched and no customer action is needed.",
+      "resolution": "This vulnerability is already patched by the vendor and requires no customer action.\n\nRemediation steps:\n  \u2022 Verify the system is updated to a non-vulnerable version.\n  \u2022 Monitor systems for any unexpected behavior.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2473",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-012"
+      ],
+      "cwe": [
+        "CWE-340",
+        "misconfiguration"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "google"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-340 (misconfiguration)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 7.7 (HIGH)\nVector       : CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear\nAttack Vector: network\nComplexity   : low\nPrivileges   : none\nUser Interact: passive\nImpact       : C/I/A\n\nEPSS Score   : 0.0030 (53.2% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:N  = Privileges Required: None\n  UI:P  = User Interaction: Passive",
+      "tool": "google",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00299,
+      "epss_percentile": 0.53206,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "google",
+      "published_date": "2026-02-20",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear",
+        "base_score": 7.7,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "Stored Cross-Site Scripting (XSS) in Vertex AI Python SDK Visualization",
+      "cve": "CVE-2026-2472",
+      "severity": "high",
+      "description": "Stored Cross-Site Scripting (XSS) in the _genai/_evals_visualization component of Google Cloud Vertex AI SDK (google-cloud-aiplatform) versions from 1.98.0 up to (but not including) 1.131.0 allows an unauthenticated remote attacker to execute arbitrary JavaScript in a victim's Jupyter or Colab environment via injecting script escape sequences into model evaluation results or dataset JSON data.",
+      "resolution": "Update Google Cloud Vertex AI SDK to a version that includes security fixes for stored XSS vulnerabilities.\n\nRemediation steps:\n  \u2022 Update the google-cloud-aiplatform SDK to version 1.131.0 or later.\n  \u2022 Sanitize all user-supplied input before displaying it.\n  \u2022 Implement strict content security policies.\n  \u2022 Educate users about potential XSS risks.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2472",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-011"
+      ],
+      "cwe": [
+        "CWE-79",
+        "xss"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "google"
+      ],
+      "data": "Published    : 2026-02-20\nCWE          : CWE-79 (xss)\n\n\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 8.6 (HIGH)\nVector       : CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: passive\nImpact       : C/I/A\n\nEPSS Score   : 0.0007 (22.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:P  = User Interaction: Passive",
+      "tool": "google",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00074,
+      "epss_percentile": 0.22518,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "google",
+      "published_date": "2026-02-20",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber",
+        "base_score": 8.6,
+        "base_severity": "HIGH"
+      }
+    }
+  ],
+  "_meta": {
+    "source_file": "test_faraday.json",
+    "total_cves": 62,
+    "kev_count": 0,
+    "high_epss": 0,
+    "false_positives": 0,
+    "virtual_hosts": {
+      "*": "0.0.0.0"
+    },
+    "enrichment": {
+      "epss": true,
+      "cisa_kev": true
+    }
+  }
+}

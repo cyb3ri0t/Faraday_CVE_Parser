@@ -1,0 +1,205 @@
+{
+  "cves": [
+    {
+      "name": "Dell Repository Manager Uncontrolled Search Path Element Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-21420",
+      "severity": "high",
+      "description": "Dell Repository Manager (DRM), versions prior to 3.4.8, contains an Uncontrolled Search Path Element vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to arbitrary code execution and escalation of privileges.",
+      "resolution": "Update Dell Repository Manager to version 3.4.8 or later to fix arbitrary code execution and privilege escalation.\n\nRemediation steps:\n  \u2022 Update Dell Repository Manager to version 3.4.8 or later.\n  \u2022 Apply vendor-supplied patches or updates.\n  \u2022 Restrict local access for low-privileged users.\n  \u2022 Monitor for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-21420",
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "cwe": [
+        "CWE-427",
+        "path-traversal"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "dell"
+      ],
+      "data": "\u2500\u2500 CVSS 3.1 \u2500\u2500\nBase Score   : 7.3 (HIGH)\nVector       : CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H\nAttack Vector: local\nComplexity   : low\nPrivileges   : low\nUser Interact: required\nScope        : unchanged\nImpact       : C/I/A\n\nCWE          : CWE-427 (path-traversal)\nEPSS Score   : 0.0001 (3.2% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\nPublished    : 2026-02-23\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:L  = Attack Vector: Local\n  AC:L  = Attack Complexity: Low\n  PR:L  = Privileges Required: Low\n  UI:R  = User Interaction: Required\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:H  = Availability: High",
+      "tool": "dell",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00015,
+      "epss_percentile": 0.0322,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "dell",
+      "published_date": "2026-02-23",
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+        "base_score": 7.3,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-2041",
+      "severity": "high",
+      "description": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Nagios Host. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the zabbixagent_configwizard_func method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-28250.",
+      "resolution": "Apply vendor patches to address command injection and RCE in Nagios Host.\n\nRemediation steps:\n  \u2022 Update Nagios Host to the latest version.\n  \u2022 Apply relevant security patches or advisories.\n  \u2022 Review and restrict access to zabbixagent_configwizard_func.\n  \u2022 Validate all user inputs for system calls.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2041",
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "cwe": [
+        "CWE-78",
+        "injection"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "zabbix"
+      ],
+      "data": "\u2500\u2500 CVSS 3.0 \u2500\u2500\nBase Score   : 7.2 (HIGH)\nVector       : CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H\nAttack Vector: network\nComplexity   : low\nPrivileges   : high\nUser Interact: none\nScope        : unchanged\nImpact       : C/I/A\n\nCWE          : CWE-78 (injection)\nEPSS Score   : 0.0179 (82.7% percentile) \ud83d\udfe1\nCISA KEV     : N/D \ud83d\udfe2\nPublished    : 2026-02-20\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  PR:H  = Privileges Required: High\n  UI:N  = User Interaction: None\n  S:U  = Scope: Unchanged\n  C:H  = Confidentiality: High\n  I:H  = Integrity: High\n  A:H  = Availability: High",
+      "tool": "zabbix",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.01785,
+      "epss_percentile": 0.82684,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "zabbix",
+      "published_date": "2026-02-20",
+      "cvss3": {
+        "vector_string": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+        "base_score": 7.2,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "Bucket Squatting in Vertex AI Experiments leads to RCE and Model Theft.",
+      "cve": "CVE-2026-2473",
+      "severity": "high",
+      "description": "Predictable bucket naming in Vertex AI Experiments in Google Cloud Vertex AI from version 1.21.0 up to\u00a0(but not including) 1.133.0 on Google Cloud Platform allows an unauthenticated remote attacker to achieve cross-tenant remote code execution, model theft, and poisoning via pre-creating predictably named Cloud Storage buckets (Bucket Squatting).\n\nThis vulnerability was patched and no customer action is needed.",
+      "resolution": "This vulnerability is already patched by the vendor and requires no customer action.\n\nRemediation steps:\n  \u2022 Verify the system is updated to a non-vulnerable version.\n  \u2022 Monitor systems for any unexpected behavior.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2473",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-012"
+      ],
+      "cwe": [
+        "CWE-340",
+        "misconfiguration"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "google"
+      ],
+      "data": "\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 7.7 (HIGH)\nVector       : CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear\nAttack Vector: network\nComplexity   : low\nPrivileges   : none\nUser Interact: passive\nImpact       : C/I/A\n\nCWE          : CWE-340 (misconfiguration)\nEPSS Score   : 0.0030 (53.2% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\nPublished    : 2026-02-20\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  AT:P  = Attack Requirements: Present\n  PR:N  = Privileges Required: None\n  UI:P  = User Interaction: Passive\n  VC:H  = Confidentiality (vulnerable): High\n  VI:H  = Integrity (vulnerable): High\n  VA:H  = Availability (vulnerable): High\n  SC:N  = Confidentiality (subsequent): None\n  SI:N  = Integrity (subsequent): None\n  SA:N  = Availability (subsequent): None\n  U:Clear  = Safety: Clear",
+      "tool": "google",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00299,
+      "epss_percentile": 0.53206,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "google",
+      "published_date": "2026-02-20",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear",
+        "base_score": 7.7,
+        "base_severity": "HIGH"
+      },
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+        "base_score": 7.7,
+        "base_severity": "HIGH"
+      }
+    },
+    {
+      "name": "Stored Cross-Site Scripting (XSS) in Vertex AI Python SDK Visualization",
+      "cve": "CVE-2026-2472",
+      "severity": "high",
+      "description": "Stored Cross-Site Scripting (XSS) in the _genai/_evals_visualization component of Google Cloud Vertex AI SDK (google-cloud-aiplatform) versions from 1.98.0 up to (but not including) 1.131.0 allows an unauthenticated remote attacker to execute arbitrary JavaScript in a victim's Jupyter or Colab environment via injecting script escape sequences into model evaluation results or dataset JSON data.",
+      "resolution": "Update Google Cloud Vertex AI SDK to a version that includes security fixes for stored XSS vulnerabilities.\n\nRemediation steps:\n  \u2022 Update the google-cloud-aiplatform SDK to version 1.131.0 or later.\n  \u2022 Sanitize all user-supplied input before displaying it.\n  \u2022 Implement strict content security policies.\n  \u2022 Educate users about potential XSS risks.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2472",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-011"
+      ],
+      "cwe": [
+        "CWE-79",
+        "xss"
+      ],
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [],
+      "tags": [
+        "google"
+      ],
+      "data": "\u2500\u2500 CVSS 4.0 \u2500\u2500\nBase Score   : 8.6 (HIGH)\nVector       : CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber\nAttack Vector: network\nComplexity   : low\nPrivileges   : low\nUser Interact: passive\nImpact       : C/I/A\n\nCWE          : CWE-79 (xss)\nEPSS Score   : 0.0007 (22.5% percentile) \ud83d\udfe2\nCISA KEV     : N/D \ud83d\udfe2\nPublished    : 2026-02-20\n\n\u2500\u2500 Legenda CVSS Vector \u2500\u2500\n  AV:N  = Attack Vector: Network\n  AC:L  = Attack Complexity: Low\n  AT:N  = Attack Requirements: None\n  PR:L  = Privileges Required: Low\n  UI:P  = User Interaction: Passive\n  VC:H  = Confidentiality (vulnerable): High\n  VI:H  = Integrity (vulnerable): High\n  VA:H  = Availability (vulnerable): High\n  SC:L  = Confidentiality (subsequent): Low\n  SI:L  = Integrity (subsequent): Low\n  SA:L  = Availability (subsequent): Low\n  U:Amber  = Safety: Amber",
+      "tool": "google",
+      "host_ip": "0.0.0.0",
+      "host_os": "",
+      "epss_score": 0.00074,
+      "epss_percentile": 0.22518,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "technology": "google",
+      "published_date": "2026-02-20",
+      "cvss4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber",
+        "base_score": 8.6,
+        "base_severity": "HIGH"
+      },
+      "cvss3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+        "base_score": 8.6,
+        "base_severity": "HIGH"
+      }
+    }
+  ],
+  "_meta": {
+    "source_file": "test2.json",
+    "total_cves": 4,
+    "kev_count": 0,
+    "high_epss": 0,
+    "false_positives": 0,
+    "virtual_hosts": {
+      "*": "0.0.0.0"
+    },
+    "enrichment": {
+      "epss": true,
+      "cisa_kev": true
+    }
+  }
+}

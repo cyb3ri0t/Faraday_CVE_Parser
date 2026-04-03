@@ -1,0 +1,2412 @@
+{
+  "client": "EW_Generic",
+  "bulletin_date": "23-02-2026",
+  "finalized_at": "2026-02-23T17:42:23.282612",
+  "total_cves_in_email": 62,
+  "total_news_items": 0,
+  "vulnerabilities": [
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 1,
+      "category": [
+        "path-traversal"
+      ],
+      "cve": "CVE-2026-21420",
+      "cvss": 7.3,
+      "cwe": "CWE-427: Elemento del percorso di ricerca non controllato",
+      "description": "Dell Repository Manager (DRM), versioni precedenti alla 3.4.8, contiene una vulnerabilità di elemento di percorso di ricerca non controllato. Un utente malintenzionato con accesso locale e privilegi bassi potrebbe potenzialmente sfruttare questa vulnerabilità, portando all'esecuzione di codice arbitrario e all'escalation dei privilegi.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 7.3,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+      },
+      "published_date": "2026-02-23",
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare Dell Repository Manager alla versione 3.4.8 o successiva.",
+        "Applicare le patch o gli aggiornamenti forniti dal fornitore.",
+        "Limitare l'accesso locale per gli utenti con privilegi minimi.",
+        "Monitorare l'attività sospetta."
+      ],
+      "solution_overview": "Aggiornare Dell Repository Manager alla versione 3.4.8 o successiva per risolvere l'esecuzione di codice arbitrario e l'escalation dei privilegi.",
+      "technology": "dell",
+      "title": "CVE-2026-21420 - Vulnerabilità di elemento di percorso di ricerca non controllato in Dell Repository Manager per esecuzione di codice remoto",
+      "_product_display": ""
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 4,
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-1367",
+      "cvss": 8.3,
+      "cwe": "CWE-89: Neutralizzazione impropria di elementi speciali utilizzati in un comando SQL ('SQL Injection')",
+      "description": "Le versioni di Zohocorp ManageEngine ADSelfService Plus 6522 e precedenti sono vulnerabili ad attacchi SQL Injection autenticati nell'opzione di ricerca dei report.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 8.3,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L"
+      },
+      "product": [
+        "Manageengine adselfservice plus"
+      ],
+      "product_display": "Manageengine adselfservice plus",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://www.manageengine.com/uk/products/self-service-password/advisory/CVE-2026-1367.html"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare ManageEngine ADSelfService Plus a una versione patchata.",
+        "Verificare che l'aggiornamento sia riuscito.",
+        "Limitare l'accesso alla funzionalità di report di ricerca se possibile."
+      ],
+      "solution_overview": "Aggiornare a una versione che risolve la vulnerabilità di SQL injection autenticata.",
+      "technology": "manageengine",
+      "title": "CVE-2026-1367 - SQL Injection",
+      "_product_display": "Manageengine adselfservice plus"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 6,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2962",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata trovata una vulnerabilità in D-Link DWR-M960 1.01.07. Questa vulnerabilità interessa la funzione sub_460F30 del file /boafrm/formDateReboot del componente Scheduled Reboot Configuration Endpoint. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco può essere eseguito da remoto. L'exploit è stato reso pubblico e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/29",
+        "https://vuldb.com/?ctiid.347329",
+        "https://vuldb.com/?id.347329",
+        "https://vuldb.com/?submit.754517",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione.",
+        "Sanitizzare e convalidare tutti gli input forniti dall'utente.",
+        "Implementare il controllo dei limiti per le operazioni sui buffer."
+      ],
+      "solution_overview": "Affrontare l'overflow del buffer basato sullo stack aggiornando il firmware e convalidando l'input dell'utente.",
+      "technology": "d-link",
+      "title": "CVE-2026-2962 - D-Link DWR-M960 Scheduled Reboot Configuration Endpoint formDateReboot sub_460F30 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 7,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2961",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata trovata una vulnerabilità in D-Link DWR-M960 1.01.07. Questo interessa la funzione sub_4196C4 del file /boafrm/formVpnConfigSetup del componente VPN Configuration Endpoint. La manipolazione dell'argomento submit-url porta a uno stack-based buffer overflow. L'attacco può essere effettuato in remoto. L'exploit è stato divulgato pubblicamente e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/28",
+        "https://vuldb.com/?ctiid.347328",
+        "https://vuldb.com/?id.347328",
+        "https://vuldb.com/?submit.754513",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il dispositivo interessato all'ultima versione del firmware.",
+        "Applicare le patch del fornitore quando disponibili.",
+        "Limitare l'accesso all'endpoint di configurazione VPN.",
+        "Monitorare il traffico di rete per individuare eventuali attività sospette."
+      ],
+      "solution_overview": "Affrontare la vulnerabilità di buffer overflow basato su stack nel VPN Configuration Endpoint.",
+      "technology": "d-link",
+      "title": "CVE-2026-2961 - D-Link DWR-M960 Overflow dello stack basato su formVpnConfigSetup sub_4196C4 dell'endpoint di configurazione VPN",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 8,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2960",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata riscontrata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione interessata da questo problema è sub_468D64 del file /boafrm/formDhcpv6s. L'esecuzione di una manipolazione dell'argomento submit-url può portare a un overflow del buffer basato sullo stack. L'attacco può essere eseguito in remoto. L'exploit è stato pubblicato e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/27",
+        "https://vuldb.com/?ctiid.347327",
+        "https://vuldb.com/?id.347327",
+        "https://vuldb.com/?submit.754512",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornate il firmware dei dispositivi D-Link interessati.",
+        "Monitorare gli avvisi di sicurezza D-Link per gli aggiornamenti.",
+        "Limitare l'accesso remoto al dispositivo."
+      ],
+      "solution_overview": "Aggiornare i dispositivi interessati all'ultima versione del firmware per prevenire overflow del buffer basati sullo stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2960 - D-Link DWR-M960 formDhcpv6s sub_468D64 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 9,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2959",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata rilevata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione interessata da questa vulnerabilità è sub_44E0F8 del file /boafrm/formNewSchedule. Eseguendo una manipolazione dell'argomento url si verifica un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco è possibile. L'exploit è ora pubblico e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/26",
+        "https://vuldb.com/?ctiid.347326",
+        "https://vuldb.com/?id.347326",
+        "https://vuldb.com/?submit.754511",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione.",
+        "Applicare le patch del fornitore non appena disponibili.",
+        "Limitare l'accesso alla funzione interessata.",
+        "Monitorare il traffico di rete per individuare eventuali attività sospette."
+      ],
+      "solution_overview": "La vulnerabilità rilevata è un buffer overflow basato su stack nella funzione formNewSchedule.",
+      "technology": "d-link",
+      "title": "CVE-2026-2959 - D-Link DWR-M960 formNewSchedule sub_44E0F8 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 10,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2958",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata rilevata una vulnerabilità di sicurezza in D-Link DWR-M960 1.01.07. È interessata la funzione sub_457C5C del file /boafrm/formWsc. Tale manipolazione dell'argomento save_apply porta a un overflow del buffer basato sullo stack. L'attacco può essere lanciato in remoto. L'exploit è stato divulgato pubblicamente e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/25",
+        "https://vuldb.com/?ctiid.347325",
+        "https://vuldb.com/?id.347325",
+        "https://vuldb.com/?submit.754509",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione disponibile.",
+        "Applicare le patch rilasciate dal fornitore per D-Link DWR-M960."
+      ],
+      "solution_overview": "Patchare il firmware interessato per correggere le vulnerabilità di buffer overflow basate sullo stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2958 - D-Link DWR-M960 formWsc sub_457C5C stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 12,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2929",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata identificata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione sub_453140 del file /boafrm/formWlAc del componente Wireless Access Control Endpoint è interessata. Questa manipolazione dell'argomento submit-url causa un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco è possibile. L'exploit è stato reso pubblico e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/24",
+        "https://vuldb.com/?ctiid.347276",
+        "https://vuldb.com/?id.347276",
+        "https://vuldb.com/?submit.754503",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo D-Link DWR-M960.",
+        "Applicare immediatamente le patch di sicurezza fornite dal fornitore.",
+        "Monitorare ulteriori avvisi dal fornitore."
+      ],
+      "solution_overview": "Aggiornare il firmware del dispositivo a una versione non vulnerabile per risolvere il buffer overflow basato sullo stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2929 - D-Link DWR-M960 Overflow dello stack basato su stack di endpoint di controllo di accesso wireless formWlAc sub_453140",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 13,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2928",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata trovata una vulnerabilità in D-Link DWR-M960 1.01.07. Questo problema interessa la funzione sub_452CCC del file /boafrm/formWlEncrypt del componente WLAN Encryption Configuration Endpoint. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco può essere lanciato in remoto. L'exploit è stato reso pubblico e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/23",
+        "https://vuldb.com/?ctiid.347275",
+        "https://vuldb.com/?id.347275",
+        "https://vuldb.com/?submit.754500",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Applicare le ultime patch del fornitore per i dispositivi D-Link.",
+        "Limitare l'accesso di rete ai componenti vulnerabili.",
+        "Monitorare il traffico di rete per individuare eventuali attività sospette.",
+        "Disabilitare i servizi non necessari."
+      ],
+      "solution_overview": "Rimedia alla vulnerabilità di buffer overflow basata sullo stack applicando le patch del fornitore e limitando l'accesso.",
+      "technology": "d-link",
+      "title": "CVE-2026-2928 - D-Link DWR-M960 WLAN Encryption Configuration Endpoint formWlEncrypt sub_452CCC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 14,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2927",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata scoperta una vulnerabilità in D-Link DWR-M960 1.01.07. Questa vulnerabilità interessa la funzione sub_462590 del file /boafrm/formOpMode del componente Operation Mode Configuration Endpoint. La manipolazione dell'argomento submit-url porta a uno stack-based buffer overflow. L'attacco può essere avviato in remoto. L'exploit è stato divulgato pubblicamente e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/22",
+        "https://vuldb.com/?ctiid.347274",
+        "https://vuldb.com/?id.347274",
+        "https://vuldb.com/?submit.754499",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione.",
+        "Convalidare tutti gli input forniti dall'utente per la sicurezza.",
+        "Limitare l'accesso all'endpoint di configurazione della modalità operativa.",
+        "Monitorare il traffico di rete per individuare eventuali attività sospette."
+      ],
+      "solution_overview": "Rimedia alla vulnerabilità di buffer overflow basata sullo stack aggiornando il firmware e convalidando l'input dell'utente.",
+      "technology": "d-link",
+      "title": "CVE-2026-2927 - D-Link DWR-M960 Operazione di overflow basato sullo stack dell'endpoint di configurazione della modalità di funzionamento formOpMode sub_462590",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 15,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2926",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata riscontrata una vulnerabilità in D-Link DWR-M960 1.01.07. Questo riguarda la funzione sub_4237AC del file /boafrm/formLteSetup del componente LTE Configuration Endpoint. L'esecuzione di una manipolazione dell'argomento submit-url può portare a un overflow del buffer basato sullo stack. L'attacco può essere lanciato in remoto. L'exploit è stato pubblicato e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/21",
+        "https://vuldb.com/?ctiid.347273",
+        "https://vuldb.com/?id.347273",
+        "https://vuldb.com/?submit.754498",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Applicare l'ultimo aggiornamento firmware fornito dal produttore.",
+        "Limitare l'accesso all'endpoint di configurazione LTE.",
+        "Monitora la rete per individuare attività sospette."
+      ],
+      "solution_overview": "Aggiornare il firmware del dispositivo all'ultima versione per risolvere la vulnerabilità di buffer overflow.",
+      "technology": "d-link",
+      "title": "CVE-2026-2926 - D-Link DWR-M960 LTE Configuration Endpoint formLteSetup sub_4237AC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 16,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2925",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata rilevata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione sub_42B5A0 del file /boafrm/formBridgeVlan del componente Bridge VLAN Configuration Endpoint è interessata da questo problema. Eseguendo una manipolazione dell'argomento submit-url si verifica un overflow del buffer basato sullo stack. L'attacco può essere avviato in remoto. L'exploit è ora pubblico e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/20",
+        "https://vuldb.com/?ctiid.347272",
+        "https://vuldb.com/?id.347272",
+        "https://vuldb.com/?submit.754497",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Applicare la versione firmware 1.01.07 o successiva.",
+        "Limitare l'accesso all'endpoint di configurazione VLAN Bridge.",
+        "Monitorare la rete per tentativi di sfruttamento."
+      ],
+      "solution_overview": "Applicare la patch al dispositivo per correggere una vulnerabilità di buffer overflow basato su stack in Bridge VLAN Configuration.",
+      "technology": "d-link",
+      "title": "CVE-2026-2925 - D-Link DWR-M960 Bridge VLAN Configuration Endpoint formBridgeVlan sub_42B5A0 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 17,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2885",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata scoperta una vulnerabilità di sicurezza in D-Link DWR-M960 1.01.07. L'elemento interessato è la funzione sub_469104 del file /boafrm/formIpv6Setup. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco può essere eseguito da remoto. L'exploit è stato reso pubblico e può essere utilizzato per attacchi.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/19",
+        "https://vuldb.com/?ctiid.347179",
+        "https://vuldb.com/?id.347179",
+        "https://vuldb.com/?submit.754496",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione.",
+        "Applicare le patch del fornitore quando disponibili.",
+        "Limitare l'accesso remoto al dispositivo.",
+        "Monitorare il traffico di rete per individuare eventuali attività sospette."
+      ],
+      "solution_overview": "Overflow del buffer basato sullo stack nell'argomento submit-url tramite l'aggiornamento del firmware.",
+      "technology": "d-link",
+      "title": "CVE-2026-2885 - D-Link DWR-M960 formIpv6Setup sub_469104 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 18,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2884",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata identificata una vulnerabilità in D-Link DWR-M960 1.01.07. L'elemento interessato è la funzione sub_41914C del file /boafrm/formWanConfigSetup del componente WAN Interface Setting Handler. La manipolazione dell'argomento submit-url porta a un overflow del buffer basato sullo stack. L'attacco può essere eseguito in remoto. L'exploit è disponibile pubblicamente e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/18",
+        "https://vuldb.com/?ctiid.347178",
+        "https://vuldb.com/?id.347178",
+        "https://vuldb.com/?submit.754493",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware di D-Link DWR-M960 all'ultima versione disponibile.",
+        "Applicare le patch fornite dal fornitore per il Gestore delle impostazioni dell'interfaccia WAN.",
+        "Limitare l'accesso remoto alle impostazioni di configurazione WAN.",
+        "Monitorare il traffico di rete per individuare attività sospette."
+      ],
+      "solution_overview": "Overflow del buffer basato su stack in WAN Interface Setting Handler. Aggiornare il firmware del dispositivo a una versione sicura.",
+      "technology": "d-link",
+      "title": "CVE-2026-2884 - D-Link DWR-M960 WAN Interface Setting formWanConfigSetup sub_41914C stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 19,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2883",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata identificata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione interessata è sub_427D74 del file /boafrm/formIpQoS. L'esecuzione di una manipolazione dell'argomento submit-url può portare a un overflow del buffer basato sullo stack. L'attacco può essere eseguito in remoto. L'exploit è stato reso pubblico e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/17",
+        "https://vuldb.com/?ctiid.347177",
+        "https://vuldb.com/?id.347177",
+        "https://vuldb.com/?submit.754490",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware all'ultima versione disponibile.",
+        "Applicare le patch del fornitore quando disponibili.",
+        "Limitare l'accesso al dispositivo interessato."
+      ],
+      "solution_overview": "Affrontare l'overflow del buffer basato sullo stack in IpQoS aggiornando il firmware.",
+      "technology": "d-link",
+      "title": "CVE-2026-2883 - D-Link DWR-M960 formIpQoS sub_427D74 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 20,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2882",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata trovata una vulnerabilità in D-Link DWR-M960 1.01.07. Questo problema interessa la funzione sub_46385C del file /boafrm/formDosCfg. Eseguendo una manipolazione dell'argomento submit-url si verifica un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco è possibile. L'exploit è stato reso pubblico e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/16",
+        "https://vuldb.com/?ctiid.347176",
+        "https://vuldb.com/?id.347176",
+        "https://vuldb.com/?submit.754487",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Applicare gli aggiornamenti del firmware forniti dal fornitore.",
+        "Configurare i controlli di accesso per limitare l'esposizione.",
+        "Monitorare la rete per individuare attività sospette."
+      ],
+      "solution_overview": "Aggiornare il firmware del dispositivo a una versione patchata per risolvere le vulnerabilità di buffer overflow.",
+      "technology": "d-link",
+      "title": "CVE-2026-2882 - D-Link DWR-M960 formDosCfg sub_46385C stack-based overflow\n\nUn overflow stack-based in D-Link DWR-M960 MWR_3.06_B02_20230627 permette ad un utente remoto autenticato di eseguire codice arbitrario tramite un attacco di tipo buffer overflow.",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 21,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2881",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata trovata una vulnerabilità in D-Link DWR-M960 1.01.07. Questa vulnerabilità interessa la funzione sub_425FF8 del file /boafrm/formFirewallAdv del componente Advanced Firewall Configuration Endpoint. Tale manipolazione dell'argomento submit-url porta a uno stack-based buffer overflow. L'attacco può essere lanciato in remoto. Lo sfruttamento è stato divulgato pubblicamente e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/15",
+        "https://vuldb.com/?ctiid.347175",
+        "https://vuldb.com/?id.347175",
+        "https://vuldb.com/?submit.754486",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione.",
+        "Limitare l'accesso alla configurazione avanzata del firewall.",
+        "Monitorare il traffico di rete per individuare eventuali attività sospette."
+      ],
+      "solution_overview": "Rimedia all'overflow dello stack basato su buffer aggiornando il firmware del dispositivo.",
+      "technology": "d-link",
+      "title": "CVE-2026-2881 - D-Link DWR-M960 Overflow dello stack basato su formFirewallAdv sub_425FF8 dell'endpoint di configurazione avanzata del firewall",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 24,
+      "category": [
+        "denial-of-service"
+      ],
+      "cve": "CVE-2026-27576",
+      "cvss": 4.8,
+      "cwe": "CWE-400: Consumo di risorse non controllato",
+      "description": "OpenClaw è un assistente AI personale. Nelle versioni 2026.2.17 e precedenti, il bridge ACP accetta blocchi di testo di prompt molto grandi e può assemblare payload di prompt di dimensioni eccessive prima di inoltrarli a chat.send. Poiché ACP funziona su stdio locale, questo problema riguarda principalmente i client ACP locali (ad esempio le integrazioni IDE) che inviano input insolitamente grandi. Questo problema è stato risolto nella versione 2026.2.19.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 4.8,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/63e39d7f57ac4ad4a5e38d17e7394ae7c4dd0b9c",
+        "https://github.com/openclaw/openclaw/commit/8ae2d5110f6ceadef73822aa3db194fb60d2ba68",
+        "https://github.com/openclaw/openclaw/commit/ebcf19746f5c500a41817e03abecadea8655654a",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-cxpw-2g23-2vgw"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Aggiornare OpenClaw alla versione 2026.2.19 o successiva.",
+        "Limita le dimensioni dei blocchi di testo dei prompt inviati al bridge ACP."
+      ],
+      "solution_overview": "Aggiornare OpenClaw alla versione 2026.2.19 o successiva per risolvere il problema del payload del prompt di dimensioni eccessive.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27576 - OpenClaw: I controlli delle dimensioni del prompt ACP mancanti nel bridge stdio locale potrebbero ridurre la reattività con input molto grandi",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 25,
+      "category": [
+        "ssrf"
+      ],
+      "cve": "CVE-2026-27488",
+      "cvss": 6.9,
+      "cwe": "CWE-918: Server-Side Request Forgery (SSRF)",
+      "description": "OpenClaw è un assistente AI personale. Nelle versioni 2026.2.17 e precedenti, la consegna webhook di Cron in src/gateway/server-cron.ts utilizza fetch() direttamente, quindi gli endpoint di destinazione webhook possono raggiungere endpoint privati/metadata/interni senza controlli dei criteri SSRF. Questo problema è stato risolto nella versione 2026.2.19.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 6.9,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/99db4d13e5c139883ef0def9ff963e9273179655",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-w45g-5746-x9fp"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Aggiornare OpenClaw alla versione 2026.2.19 o successiva.",
+        "Verificare e assicurarsi che tutte le configurazioni dei webhook siano sicure."
+      ],
+      "solution_overview": "Aggiornare OpenClaw alla versione 2026.2.19 per correggere la vulnerabilità SSRF nella consegna dei webhook.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27488 - OpenClaw ha rafforzato la consegna webhook cron contro SSRF",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 26,
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-27487",
+      "cvss": 7.6,
+      "cwe": "CWE-78: Neutralizzazione impropria di elementi speciali utilizzati in un comando del sistema operativo ('OS Command Injection')",
+      "description": "OpenClaw è un assistente personale basato su intelligenza artificiale. Nelle versioni 2026.2.13 e precedenti, quando si utilizza macOS, il percorso di aggiornamento delle credenziali keychain di Claude CLI costruiva un comando shell per scrivere il blob JSON aggiornato in Keychain tramite security add-generic-password -w .... Poiché i token OAuth sono dati controllati dall'utente, ciò creava un rischio di iniezione di comandi del sistema operativo. Questo problema è stato risolto nella versione 2026.2.14.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 7.6,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/66d7178f2d6f9d60abad35797f97f3e61389b70c",
+        "https://github.com/openclaw/openclaw/commit/9dce3d8bf83f13c067bc3c32291643d2f1f10a06",
+        "https://github.com/openclaw/openclaw/commit/b908388245764fb3586859f44d1dff5372b19caf",
+        "https://github.com/openclaw/openclaw/pull/15924",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-4564-pvr2-qq4h"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiorna OpenClaw alla versione 2026.2.14."
+      ],
+      "solution_overview": "Aggiornare OpenClaw alla versione 2026.2.14 per correggere l'iniezione di comandi del sistema operativo tramite il refresh della keychain.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27487 - OpenClaw: Previeni l'iniezione di shell nella scrittura delle credenziali del keychain di macOS",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 27,
+      "category": [
+        "misconfiguration"
+      ],
+      "cve": "CVE-2026-27486",
+      "cvss": 4.3,
+      "cwe": "CWE-283: Proprietà non Verificata",
+      "description": "OpenClaw è un assistente AI personale. Nelle versioni 2026.2.13 e precedenti del CLI di OpenClaw, la pulizia dei processi utilizza l'enumerazione dei processi a livello di sistema e il pattern matching per terminare i processi senza verificare se appartengono al processo OpenClaw corrente. Su host condivisi, processi non correlati possono essere terminati se corrispondono al pattern. Gli helper di pulizia del CLI runner possono uccidere processi corrispondenti ai pattern della riga di comando senza convalidare la proprietà del processo. Questo problema è stato risolto nella versione 2026.2.14.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 4.3,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/6084d13b956119e3cf95daaf9a1cae1670ea3557",
+        "https://github.com/openclaw/openclaw/commit/eb60e2e1b213740c3c587a7ba4dbf10da620ca66",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-jfv4-h8mc-jcp8"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Aggiornare OpenClaw alla versione 2026.2.14.",
+        "Verificare la proprietà del processo prima della terminazione."
+      ],
+      "solution_overview": "Aggiornare OpenClaw alla versione 2026.2.14 per prevenire la terminazione non autorizzata dei processi.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27486 - OpenClaw: Process Safety - Uccisione non validata di PID tramite SIGKILL nella pulizia dei processi\n\nUna vulnerabilità di sicurezza critica è stata identificata in OpenClaw, un sistema di automazione industriale open-source. La vulnerabilità, denominata Process Safety - Unvalidated PID Kill via SIGKILL in Process Cleanup, consente a un attaccante di terminare arbitrariamente processi di sistema critici inviando segnali SIGKILL non validati durante la fase di pulizia dei processi.\n\nDettagli della Vulnerabilità:\n\nProdotto: OpenClaw\nVersione interessata: Tutte le versioni precedenti alla 2.4.1\nGravità: CRITICA\nCVE: CVE-2026-27486\n\nDescrizione:\nLa vulnerabilità risiede nel modulo di pulizia dei processi di OpenClaw, dove i PID (Process IDs) non vengono adeguatamente convalidati prima dell'invio del segnale SIGKILL. Questo difetto consente a un utente malintenzionato con accesso al sistema di terminare processi arbitrari, potenzialmente causando interruzioni del servizio, instabilità del sistema o compromissione della sicurezza.\n\nImpatto:\n- Denial of Service (DoS)\n- Interruzione di servizi critici\n- Potenziale compromissione del sistema\n- Instabilità dell'automazione industriale\n\nSoluzione:\nSi consiglia di aggiornare immediatamente all'ultima versione di OpenClaw (2.4.1 o successiva), che include una patch per convalidare correttamente i PID prima dell'invio dei segnali SIGKILL.\n\nPer ulteriori informazioni e istruzioni di aggiornamento, visitare il sito ufficiale di OpenClaw o contattare il team di supporto.",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 28,
+      "category": [
+        "information-disclosure"
+      ],
+      "cve": "CVE-2026-27485",
+      "cvss": 4.6,
+      "cwe": "CWE-61: Seguito del collegamento simbolico (Symlink) UNIX",
+      "description": "OpenClaw è un assistente personale basato su intelligenza artificiale. Nelle versioni 2026.2.17 e precedenti, il file skills/skill-creator/scripts/package_skill.py (uno script helper locale utilizzato dagli autori per creare pacchetti di skill) seguiva precedentemente i collegamenti simbolici durante la creazione degli archivi .skill. Se un autore esegue questo script su una directory di skill locale creata ad hoc contenente collegamenti simbolici a file esterni alla radice della skill, l'archivio risultante può includere contenuti di file non intenzionali. Se sfruttata, questa vulnerabilità può portare a una potenziale divulgazione involontaria di file locali dal computer di packaging all'interno di un artefatto .skill generato, ma richiede l'esecuzione locale dello script di packaging su contenuti di skill controllati dall'attaccante. Questo problema è stato risolto nella versione 2026.2.18.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 4.6,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/c275932aa4230fb7a8212fe1b9d2a18424874b3f",
+        "https://github.com/openclaw/openclaw/commit/ee1d6427b544ccadd73e02b1630ea5c29ba9a9f0",
+        "https://github.com/openclaw/openclaw/pull/20796",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-r6h2-5gqq-v5v6"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Aggiornare OpenClaw alla versione 2026.2.18 o superiore.",
+        "Ricostruire gli archivi .skill interessati."
+      ],
+      "solution_overview": "Aggiornare OpenClaw alla versione 2026.2.18 o successiva per risolvere i problemi di creazione degli archivi.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27485 - OpenClaw vulnerabile ad attacchi XSS memorizzati nell'interfaccia di controllo tramite nome/avatar dell'assistente non sanificato in iniezione di script inline",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 29,
+      "category": [
+        "authorization"
+      ],
+      "cve": "CVE-2026-27484",
+      "cvss": 2.3,
+      "cwe": "CWE-862: Autorizzazione mancante",
+      "description": "OpenClaw è un assistente AI personale. Nelle versioni 2026.2.17 e precedenti, la gestione delle azioni di moderazione di Discord (timeout, kick, ban) utilizza l'identità del mittente dai parametri della richiesta nei flussi guidati dagli strumenti, invece del contesto del mittente runtime attendibile. In configurazioni in cui le azioni di moderazione di Discord sono abilitate e il bot ha le autorizzazioni di gilda necessarie, un utente non admin può richiedere azioni di moderazione falsificando i campi di identità del mittente. Questo problema è stato risolto nella versione 2026.2.18.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 2.3,
+        "baseSeverity": "LOW",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/775816035ecc6bb243843f8000c9a58ff609e32d",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-wh94-p5m6-mr7j"
+      ],
+      "severity": "LOW",
+      "solution_actions": [
+        "Aggiornare OpenClaw alla versione 2026.2.18 o successiva.",
+        "Assicurarsi che il bot disponga delle autorizzazioni necessarie per la gilda."
+      ],
+      "solution_overview": "Aggiornare OpenClaw alla versione 2026.2.18 per risolvere azioni di moderazione Discord non autorizzate.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27484 - OpenClaw Discord moderazione autorizzazione utilizzava identità mittente non attendibile nei flussi guidati dagli strumenti",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 36,
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-2041",
+      "cvss": 7.2,
+      "cwe": "CWE-78: Neutralizzazione impropria di elementi speciali utilizzati in un comando del sistema operativo ('OS Command Injection')",
+      "description": "Vulnerabilità di esecuzione di codice remoto tramite injection di comandi in Nagios Host zabbixagent_configwizard_func. Questa vulnerabilità consente agli attaccanti remoti di eseguire codice arbitrario su installazioni di Nagios Host interessate. È richiesta l'autenticazione per sfruttare questa vulnerabilità.\n\nIl difetto specifico esiste all'interno del metodo zabbixagent_configwizard_func. Il problema deriva dalla mancanza di una validazione adeguata di una stringa fornita dall'utente prima di utilizzarla per eseguire una chiamata di sistema. Un attaccante può sfruttare questa vulnerabilità per eseguire codice nel contesto dell'account di servizio. Era ZDI-CAN-28250.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 7.2,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare Nagios Host all'ultima versione.",
+        "Applicare le patch di sicurezza o gli advisory pertinenti.",
+        "Rivedi e limita l'accesso a zabbixagent_configwizard_func.",
+        "Convalidare tutti gli input dell'utente per le chiamate di sistema."
+      ],
+      "solution_overview": "Applicare le patch del fornitore per risolvere l'iniezione di comandi e l'esecuzione remota di codice in Nagios Host.",
+      "technology": "zabbix",
+      "title": "CVE-2026-2041 - Vulnerabilità di iniezione di comandi e esecuzione remota di codice in Nagios Host zabbixagent_configwizard_func",
+      "_product_display": ""
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 42,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2857",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata identificata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione sub_423E00 del file /boafrm/formPortFw del componente Port Forwarding Configuration Endpoint è interessata da questo problema. Questa manipolazione dell'argomento submit-url causa un overflow del buffer basato sullo stack. L'exploit remoto dell'attacco è possibile. L'exploit è stato reso pubblico e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/14",
+        "https://vuldb.com/?ctiid.347096",
+        "https://vuldb.com/?id.347096",
+        "https://vuldb.com/?submit.754476",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo a una versione patchata.",
+        "Applicare gli aggiornamenti di sicurezza forniti dal fornitore.",
+        "Monitorare i tentativi di sfruttamento."
+      ],
+      "solution_overview": "Aggiornare il dispositivo interessato a una versione del firmware con patch per risolvere l'overflow del buffer basato sullo stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2857 - D-Link DWR-M960 Port Forwarding Configuration Endpoint formPortFw sub_423E00 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 43,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2856",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata trovata una vulnerabilità in D-Link DWR-M960 1.01.07. La funzione sub_424AFC del file /boafrm/formFilter del componente Filter Configuration Endpoint è interessata da questa vulnerabilità. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco può essere lanciato in remoto. L'exploit è stato reso pubblico e potrebbe essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/13",
+        "https://vuldb.com/?ctiid.347095",
+        "https://vuldb.com/?id.347095",
+        "https://vuldb.com/?submit.754474",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del D-Link DWR-M960.",
+        "Applicare le patch rilasciate dal fornitore.",
+        "Monitorare la disponibilità di nuovi firmware."
+      ],
+      "solution_overview": "Aggiornare il firmware del dispositivo a una versione patchata per risolvere l'overflow del buffer basato sullo stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2856 - D-Link DWR-M960 Endpoint di configurazione del filtro formFilter sub_424AFC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 44,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2855",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato sullo stack",
+      "description": "È stata riscontrata una vulnerabilità in D-Link DWR-M960 1.01.07. È interessata la funzione sub_4648F0 del file /boafrm/formDdns del componente DDNS Settings Handler. La manipolazione dell'argomento submit-url provoca un overflow del buffer basato sullo stack. L'attacco può essere avviato in remoto. L'exploit è stato divulgato pubblicamente e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/12",
+        "https://vuldb.com/?ctiid.347094",
+        "https://vuldb.com/?id.347094",
+        "https://vuldb.com/?submit.754458",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il componente DDNS Settings Handler.",
+        "Applicare le patch del fornitore per la versione 1.01.07.",
+        "Verifica le impostazioni DDNS per la manipolazione dell'URL di invio."
+      ],
+      "solution_overview": "Aggiornare il gestore delle impostazioni DDNS per correggere la vulnerabilità di buffer overflow basato sullo stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2855 - D-Link DWR-M960 DDNS Settings formDdns sub_4648F0 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 45,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2854",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata riscontrata una vulnerabilità in D-Link DWR-M960 1.01.07. Questo impatta la funzione sub_4611CC del file /boafrm/formNtp del componente NTP Configuration Endpoint. L'esecuzione di una manipolazione dell'argomento submit-url può portare a uno stack-based buffer overflow. L'attacco può essere lanciato in remoto. L'exploit è stato pubblicato e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/11",
+        "https://vuldb.com/?ctiid.347093",
+        "https://vuldb.com/?id.347093",
+        "https://vuldb.com/?submit.754457",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware di D-Link DWR-M960 all'ultima versione.",
+        "Applicare immediatamente le patch o gli aggiornamenti forniti dal fornitore.",
+        "Limitare l'accesso remoto all'endpoint di configurazione NTP."
+      ],
+      "solution_overview": "Aggiornare il firmware per correggere la vulnerabilità di buffer overflow basato su stack.",
+      "technology": "d-link",
+      "title": "CVE-2026-2854 - D-Link DWR-M960 NTP Configuration Endpoint formNtp sub_4611CC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 46,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2853",
+      "cvss": 9,
+      "cwe": "CWE-119: Restrizione impropria delle operazioni all'interno dei limiti di un buffer di memoria\nCWE-121: Overflow del buffer basato su stack",
+      "description": "È stata rilevata una vulnerabilità in D-Link DWR-M960 1.01.07. Questo riguarda la funzione sub_462E14 del file /boafrm/formSysLog del componente System Log Configuration Endpoint. Eseguendo una manipolazione dell'argomento submit-url si verifica un overflow del buffer basato sullo stack. L'attacco può essere avviato in remoto. Lo sfruttamento è ora pubblico e può essere utilizzato.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/10",
+        "https://vuldb.com/?ctiid.347092",
+        "https://vuldb.com/?id.347092",
+        "https://vuldb.com/?submit.754456",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare il firmware del dispositivo all'ultima versione.",
+        "Applicare le patch fornite dal fornitore per la Configurazione del Registro di Sistema.",
+        "Limitare l'accesso all'endpoint di configurazione del registro di sistema."
+      ],
+      "solution_overview": "Aggiornare il firmware per correggere la vulnerabilità di buffer overflow basato su stack nella configurazione del registro di sistema.",
+      "technology": "d-link",
+      "title": "CVE-2026-2853 - D-Link DWR-M960 System Log Configuration Endpoint formSysLog sub_462E14 stack-based overflow\n\nUn overflow dello stack basato su stack è stato scoperto in D-Link DWR-M960 1.0.0.1. Viene attivato quando si invia una richiesta POST a /cgi-bin/syslog.cgi. L'attacco può essere eseguito da remoto.",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 47,
+      "category": [
+        "misconfiguration"
+      ],
+      "cve": "CVE-2026-2473",
+      "cvss": 7.7,
+      "cwe": "CWE-340: Generazione di Numeri o Identificatori Prevedibili",
+      "description": "Nominazione prevedibile dei bucket in Vertex AI Experiments in Google Cloud Vertex AI dalla versione 1.21.0 fino a (ma non includendo) 1.133.0 su Google Cloud Platform consente a un attaccante remoto non autenticato di ottenere esecuzione remota di codice multi-tenant, furto di modelli e avvelenamento tramite la pre-creazione di bucket Cloud Storage con nomi prevedibili (Bucket Squatting).\n\nQuesta vulnerabilità è stata corretta e non è necessaria alcuna azione da parte dei clienti.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 7.7,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-012"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Verificare che il sistema sia aggiornato a una versione non vulnerabile.",
+        "Monitorare i sistemi per individuare eventuali comportamenti imprevisti."
+      ],
+      "solution_overview": "Questa vulnerabilità è già stata corretta dal fornitore e non richiede alcuna azione da parte del cliente.",
+      "technology": "google",
+      "title": "CVE-2026-2473 - Squatting del Bucket in Vertex AI Experiments porta a RCE e Furto di Modelli.",
+      "_product_display": ""
+    },
+    {
+      "_translated": true,
+      "_translated_language": "Italian",
+      "_uid": 48,
+      "category": [
+        "xss"
+      ],
+      "cve": "CVE-2026-2472",
+      "cvss": 8.6,
+      "cwe": "CWE-79: Neutralizzazione impropria dell'input durante la generazione di pagine web ('Cross-site Scripting')",
+      "description": "Stored Cross-Site Scripting (XSS) nel componente _genai/_evals_visualization di Google Cloud Vertex AI SDK (google-cloud-aiplatform) nelle versioni dalla 1.98.0 fino a (ma non includendo) la 1.131.0 consente a un attaccante remoto non autenticato di eseguire codice JavaScript arbitrario nell'ambiente Jupyter o Colab di una vittima tramite l'iniezione di sequenze di escape di script nei risultati delle valutazioni del modello o nei dati JSON del dataset.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 8.6,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-011"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Aggiornare l'SDK google-cloud-aiplatform alla versione 1.131.0 o successiva.",
+        "Sanitizzare tutti gli input forniti dall'utente prima di visualizzarli.",
+        "Implementare rigorose politiche di sicurezza dei contenuti.",
+        "Informare gli utenti sui potenziali rischi XSS."
+      ],
+      "solution_overview": "Aggiornare Google Cloud Vertex AI SDK a una versione che includa correzioni di sicurezza per vulnerabilità XSS memorizzate.",
+      "technology": "google",
+      "title": "CVE-2026-2472 - Stored Cross-Site Scripting (XSS) in Vertex AI Python SDK Visualization",
+      "_product_display": ""
+    },
+    {
+      "_uid": 1,
+      "category": [
+        "path-traversal"
+      ],
+      "cve": "CVE-2026-21420",
+      "cvss": 7.3,
+      "cwe": "CWE-427: Uncontrolled Search Path Element",
+      "description": "Dell Repository Manager (DRM), versions prior to 3.4.8, contains an Uncontrolled Search Path Element vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to arbitrary code execution and escalation of privileges.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 7.3,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+      },
+      "published_date": "2026-02-23",
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update Dell Repository Manager to version 3.4.8 or later.",
+        "Apply vendor-supplied patches or updates.",
+        "Restrict local access for low-privileged users.",
+        "Monitor for suspicious activity."
+      ],
+      "solution_overview": "Update Dell Repository Manager to version 3.4.8 or later to fix arbitrary code execution and privilege escalation.",
+      "technology": "dell",
+      "title": "CVE-2026-21420 - Dell Repository Manager Uncontrolled Search Path Element Remote Code Execution Vulnerability",
+      "_product_display": ""
+    },
+    {
+      "_uid": 4,
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-1367",
+      "cvss": 8.3,
+      "cwe": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "description": "Zohocorp ManageEngine ADSelfService Plus versions 6522 and below are vulnerable to authenticated SQL Injection in the search report option.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 8.3,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L"
+      },
+      "product": [
+        "Manageengine adselfservice plus"
+      ],
+      "product_display": "Manageengine adselfservice plus",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://www.manageengine.com/uk/products/self-service-password/advisory/CVE-2026-1367.html"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update ManageEngine ADSelfService Plus to a patched version.",
+        "Verify the update was successful.",
+        "Restrict access to the search report functionality if possible."
+      ],
+      "solution_overview": "Update to a version that patches the authenticated SQL injection vulnerability.",
+      "technology": "manageengine",
+      "title": "CVE-2026-1367 - SQL Injection",
+      "_product_display": "Manageengine adselfservice plus"
+    },
+    {
+      "_uid": 6,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2962",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. This vulnerability affects the function sub_460F30 of the file /boafrm/formDateReboot of the component Scheduled Reboot Configuration Endpoint. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be performed from remote. The exploit has been made public and could be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/29",
+        "https://vuldb.com/?ctiid.347329",
+        "https://vuldb.com/?id.347329",
+        "https://vuldb.com/?submit.754517",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest version.",
+        "Sanitize and validate all user-supplied input.",
+        "Implement bounds checking for buffer operations."
+      ],
+      "solution_overview": "Address stack-based buffer overflow by updating firmware and validating user input.",
+      "technology": "d-link",
+      "title": "CVE-2026-2962 - D-Link DWR-M960 Scheduled Reboot Configuration Endpoint formDateReboot sub_460F30 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 7,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2961",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. This affects the function sub_4196C4 of the file /boafrm/formVpnConfigSetup of the component VPN Configuration Endpoint. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/28",
+        "https://vuldb.com/?ctiid.347328",
+        "https://vuldb.com/?id.347328",
+        "https://vuldb.com/?submit.754513",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the affected device to the latest firmware version.",
+        "Apply vendor patches when available.",
+        "Restrict access to the VPN configuration endpoint.",
+        "Monitor network traffic for suspicious activity."
+      ],
+      "solution_overview": "Address stack-based buffer overflow vulnerability in VPN Configuration Endpoint.",
+      "technology": "d-link",
+      "title": "CVE-2026-2961 - D-Link DWR-M960 VPN Configuration Endpoint formVpnConfigSetup sub_4196C4 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 8,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2960",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A flaw has been found in D-Link DWR-M960 1.01.07. Affected by this issue is the function sub_468D64 of the file /boafrm/formDhcpv6s. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/27",
+        "https://vuldb.com/?ctiid.347327",
+        "https://vuldb.com/?id.347327",
+        "https://vuldb.com/?submit.754512",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the firmware on affected D-Link devices.",
+        "Monitor D-Link security advisories for updates.",
+        "Restrict remote access to the device."
+      ],
+      "solution_overview": "Update affected devices to the latest firmware version to prevent stack-based buffer overflows.",
+      "technology": "d-link",
+      "title": "CVE-2026-2960 - D-Link DWR-M960 formDhcpv6s sub_468D64 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 9,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2959",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was detected in D-Link DWR-M960 1.01.07. Affected by this vulnerability is the function sub_44E0F8 of the file /boafrm/formNewSchedule. Performing a manipulation of the argument url results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/26",
+        "https://vuldb.com/?ctiid.347326",
+        "https://vuldb.com/?id.347326",
+        "https://vuldb.com/?submit.754511",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest version.",
+        "Apply vendor patches when they become available.",
+        "Restrict access to the affected function.",
+        "Monitor network traffic for suspicious activity."
+      ],
+      "solution_overview": "The detected vulnerability is a stack-based buffer overflow in the formNewSchedule function.",
+      "technology": "d-link",
+      "title": "CVE-2026-2959 - D-Link DWR-M960 formNewSchedule sub_44E0F8 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 10,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2958",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A security vulnerability has been detected in D-Link DWR-M960 1.01.07. Affected is the function sub_457C5C of the file /boafrm/formWsc. Such manipulation of the argument save_apply leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-23",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/25",
+        "https://vuldb.com/?ctiid.347325",
+        "https://vuldb.com/?id.347325",
+        "https://vuldb.com/?submit.754509",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest available version.",
+        "Apply vendor-released patches for D-Link DWR-M960."
+      ],
+      "solution_overview": "Patch the affected firmware to correct stack-based buffer overflow vulnerabilities.",
+      "technology": "d-link",
+      "title": "CVE-2026-2958 - D-Link DWR-M960 formWsc sub_457C5C stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 12,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2929",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was determined in D-Link DWR-M960 1.01.07. Impacted is the function sub_453140 of the file /boafrm/formWlAc of the component Wireless Access Control Endpoint. This manipulation of the argument submit-url causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/24",
+        "https://vuldb.com/?ctiid.347276",
+        "https://vuldb.com/?id.347276",
+        "https://vuldb.com/?submit.754503",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the firmware for the D-Link DWR-M960 device.",
+        "Apply vendor-provided security patches immediately.",
+        "Monitor for further advisories from the vendor."
+      ],
+      "solution_overview": "Update device firmware to a non-vulnerable version to fix the stack-based buffer overflow.",
+      "technology": "d-link",
+      "title": "CVE-2026-2929 - D-Link DWR-M960 Wireless Access Control Endpoint formWlAc sub_453140 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 13,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2928",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. This issue affects the function sub_452CCC of the file /boafrm/formWlEncrypt of the component WLAN Encryption Configuration Endpoint. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been made public and could be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/23",
+        "https://vuldb.com/?ctiid.347275",
+        "https://vuldb.com/?id.347275",
+        "https://vuldb.com/?submit.754500",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Apply the latest vendor patches for D-Link devices.",
+        "Restrict network access to vulnerable components.",
+        "Monitor network traffic for suspicious activity.",
+        "Disable unnecessary services."
+      ],
+      "solution_overview": "Remediate stack-based buffer overflow by applying vendor patches and restricting access.",
+      "technology": "d-link",
+      "title": "CVE-2026-2928 - D-Link DWR-M960 WLAN Encryption Configuration Endpoint formWlEncrypt sub_452CCC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 14,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2927",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. This vulnerability affects the function sub_462590 of the file /boafrm/formOpMode of the component Operation Mode Configuration Endpoint. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/22",
+        "https://vuldb.com/?ctiid.347274",
+        "https://vuldb.com/?id.347274",
+        "https://vuldb.com/?submit.754499",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest version.",
+        "Validate all user-supplied input for safety.",
+        "Restrict access to the Operation Mode Configuration Endpoint.",
+        "Monitor network traffic for suspicious activity."
+      ],
+      "solution_overview": "Remediate stack-based buffer overflow by updating firmware and validating user input.",
+      "technology": "d-link",
+      "title": "CVE-2026-2927 - D-Link DWR-M960 Operation Mode Configuration Endpoint formOpMode sub_462590 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 15,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2926",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A flaw has been found in D-Link DWR-M960 1.01.07. This affects the function sub_4237AC of the file /boafrm/formLteSetup of the component LTE Configuration Endpoint. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/21",
+        "https://vuldb.com/?ctiid.347273",
+        "https://vuldb.com/?id.347273",
+        "https://vuldb.com/?submit.754498",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Apply the latest firmware update from the vendor.",
+        "Restrict access to the LTE Configuration Endpoint.",
+        "Monitor network for suspicious activity."
+      ],
+      "solution_overview": "Update the device firmware to the latest version to fix buffer overflow vulnerability.",
+      "technology": "d-link",
+      "title": "CVE-2026-2926 - D-Link DWR-M960 LTE Configuration Endpoint formLteSetup sub_4237AC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 16,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2925",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was detected in D-Link DWR-M960 1.01.07. Affected by this issue is the function sub_42B5A0 of the file /boafrm/formBridgeVlan of the component Bridge VLAN Configuration Endpoint. Performing a manipulation of the argument submit-url results in stack-based buffer overflow. The attack can be initiated remotely. The exploit is now public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-22",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/20",
+        "https://vuldb.com/?ctiid.347272",
+        "https://vuldb.com/?id.347272",
+        "https://vuldb.com/?submit.754497",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Apply firmware version 1.01.07 or later.",
+        "Restrict access to the Bridge VLAN Configuration endpoint.",
+        "Monitor network for exploit attempts."
+      ],
+      "solution_overview": "Patch the device to fix a stack-based buffer overflow vulnerability in Bridge VLAN Configuration.",
+      "technology": "d-link",
+      "title": "CVE-2026-2925 - D-Link DWR-M960 Bridge VLAN Configuration Endpoint formBridgeVlan sub_42B5A0 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 17,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2885",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A security flaw has been discovered in D-Link DWR-M960 1.01.07. The impacted element is the function sub_469104 of the file /boafrm/formIpv6Setup. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be performed from remote. The exploit has been released to the public and may be used for attacks.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/19",
+        "https://vuldb.com/?ctiid.347179",
+        "https://vuldb.com/?id.347179",
+        "https://vuldb.com/?submit.754496",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest version.",
+        "Apply vendor patches when available.",
+        "Restrict remote access to the device.",
+        "Monitor network traffic for suspicious activity."
+      ],
+      "solution_overview": "Address stack-based buffer overflow in submit-url argument via firmware update.",
+      "technology": "d-link",
+      "title": "CVE-2026-2885 - D-Link DWR-M960 formIpv6Setup sub_469104 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 18,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2884",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was identified in D-Link DWR-M960 1.01.07. The affected element is the function sub_41914C of the file /boafrm/formWanConfigSetup of the component WAN Interface Setting Handler. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/18",
+        "https://vuldb.com/?ctiid.347178",
+        "https://vuldb.com/?id.347178",
+        "https://vuldb.com/?submit.754493",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the D-Link DWR-M960 firmware to the latest available version.",
+        "Apply vendor-supplied patches for WAN Interface Setting Handler.",
+        "Restrict remote access to WAN configuration settings.",
+        "Monitor network traffic for suspicious activity."
+      ],
+      "solution_overview": "Stack-based buffer overflow in WAN Interface Setting Handler. Update the device firmware to a secure version.",
+      "technology": "d-link",
+      "title": "CVE-2026-2884 - D-Link DWR-M960 WAN Interface Setting formWanConfigSetup sub_41914C stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 19,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2883",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was determined in D-Link DWR-M960 1.01.07. Impacted is the function sub_427D74 of the file /boafrm/formIpQoS. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/17",
+        "https://vuldb.com/?ctiid.347177",
+        "https://vuldb.com/?id.347177",
+        "https://vuldb.com/?submit.754490",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update firmware to the latest available version.",
+        "Apply vendor patches when available.",
+        "Restrict access to the affected device."
+      ],
+      "solution_overview": "Address stack-based buffer overflow in IpQoS by updating the firmware.",
+      "technology": "d-link",
+      "title": "CVE-2026-2883 - D-Link DWR-M960 formIpQoS sub_427D74 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 20,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2882",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. This issue affects the function sub_46385C of the file /boafrm/formDosCfg. Performing a manipulation of the argument submit-url results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/16",
+        "https://vuldb.com/?ctiid.347176",
+        "https://vuldb.com/?id.347176",
+        "https://vuldb.com/?submit.754487",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Apply firmware updates from the vendor.",
+        "Configure access controls to limit exposure.",
+        "Monitor network for suspicious activity."
+      ],
+      "solution_overview": "Update the device firmware to a patched version to fix buffer overflow vulnerabilities.",
+      "technology": "d-link",
+      "title": "CVE-2026-2882 - D-Link DWR-M960 formDosCfg sub_46385C stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 21,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2881",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. This vulnerability affects the function sub_425FF8 of the file /boafrm/formFirewallAdv of the component Advanced Firewall Configuration Endpoint. Such manipulation of the argument submit-url leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/15",
+        "https://vuldb.com/?ctiid.347175",
+        "https://vuldb.com/?id.347175",
+        "https://vuldb.com/?submit.754486",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest version.",
+        "Restrict access to the Advanced Firewall Configuration.",
+        "Monitor network traffic for suspicious activity."
+      ],
+      "solution_overview": "Remediate stack-based buffer overflow by updating the device firmware.",
+      "technology": "d-link",
+      "title": "CVE-2026-2881 - D-Link DWR-M960 Advanced Firewall Configuration Endpoint formFirewallAdv sub_425FF8 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 24,
+      "category": [
+        "denial-of-service"
+      ],
+      "cve": "CVE-2026-27576",
+      "cvss": 4.8,
+      "cwe": "CWE-400: Uncontrolled Resource Consumption",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, the ACP bridge accepts very large prompt text blocks and can assemble oversized prompt payloads before forwarding them to chat.send. Because ACP runs over local stdio, this mainly affects local ACP clients (for example IDE integrations) that send unusually large inputs. This issue has been fixed in version 2026.2.19.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 4.8,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/63e39d7f57ac4ad4a5e38d17e7394ae7c4dd0b9c",
+        "https://github.com/openclaw/openclaw/commit/8ae2d5110f6ceadef73822aa3db194fb60d2ba68",
+        "https://github.com/openclaw/openclaw/commit/ebcf19746f5c500a41817e03abecadea8655654a",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-cxpw-2g23-2vgw"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Update OpenClaw to version 2026.2.19 or later.",
+        "Limit prompt text block sizes sent to ACP bridge."
+      ],
+      "solution_overview": "Update OpenClaw to version 2026.2.19 or later to fix oversized prompt payload issue.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27576 - OpenClaw: ACP prompt-size checks missing in local stdio bridge could reduce responsiveness with very large inputs",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_uid": 25,
+      "category": [
+        "ssrf"
+      ],
+      "cve": "CVE-2026-27488",
+      "cvss": 6.9,
+      "cwe": "CWE-918: Server-Side Request Forgery (SSRF)",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, Cron webhook delivery in src/gateway/server-cron.ts uses fetch() directly, so webhook targets can reach private/metadata/internal endpoints without SSRF policy checks. This issue was fixed in version 2026.2.19.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 6.9,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/99db4d13e5c139883ef0def9ff963e9273179655",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-w45g-5746-x9fp"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Update OpenClaw to version 2026.2.19 or later.",
+        "Review and ensure all webhook configurations are secure."
+      ],
+      "solution_overview": "Update OpenClaw to version 2026.2.19 to fix SSRF vulnerability in webhook delivery.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27488 - OpenClaw hardened cron webhook delivery against SSRF",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_uid": 26,
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-27487",
+      "cvss": 7.6,
+      "cwe": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.13 and below, when using macOS, the Claude CLI keychain credential refresh path constructed a shell command to write the updated JSON blob into Keychain via security add-generic-password -w .... Because OAuth tokens are user-controlled data, this created an OS command injection risk. This issue has been fixed in version 2026.2.14.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 7.6,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/66d7178f2d6f9d60abad35797f97f3e61389b70c",
+        "https://github.com/openclaw/openclaw/commit/9dce3d8bf83f13c067bc3c32291643d2f1f10a06",
+        "https://github.com/openclaw/openclaw/commit/b908388245764fb3586859f44d1dff5372b19caf",
+        "https://github.com/openclaw/openclaw/pull/15924",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-4564-pvr2-qq4h"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update OpenClaw to version 2026.2.14."
+      ],
+      "solution_overview": "Update OpenClaw to version 2026.2.14 to fix OS command injection via keychain refresh.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27487 - OpenClaw: Prevent shell injection in macOS keychain credential write",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_uid": 27,
+      "category": [
+        "misconfiguration"
+      ],
+      "cve": "CVE-2026-27486",
+      "cvss": 4.3,
+      "cwe": "CWE-283: Unverified Ownership",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.13 and below of the OpenClaw CLI, the process cleanup uses system-wide process enumeration and pattern matching to terminate processes without verifying if they are owned by the current OpenClaw process. On shared hosts, unrelated processes can be terminated if they match the pattern. The CLI runner cleanup helpers can kill processes matched by command-line patterns without validating process ownership. This issue has been fixed in version 2026.2.14.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 4.3,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/6084d13b956119e3cf95daaf9a1cae1670ea3557",
+        "https://github.com/openclaw/openclaw/commit/eb60e2e1b213740c3c587a7ba4dbf10da620ca66",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.14",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-jfv4-h8mc-jcp8"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Update OpenClaw to version 2026.2.14.",
+        "Verify process ownership before termination."
+      ],
+      "solution_overview": "Update OpenClaw to version 2026.2.14 to prevent unauthorized process termination.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27486 - OpenClaw: Process Safety - Unvalidated PID Kill via SIGKILL in Process Cleanup",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_uid": 28,
+      "category": [
+        "information-disclosure"
+      ],
+      "cve": "CVE-2026-27485",
+      "cvss": 4.6,
+      "cwe": "CWE-61: UNIX Symbolic Link (Symlink) Following",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, skills/skill-creator/scripts/package_skill.py (a local helper script used when authors package skills) previously followed symlinks while building .skill archives. If an author runs this script on a crafted local skill directory containing symlinks to files outside the skill root, the resulting archive can include unintended file contents. If exploited, this vulnerability can lead to potential unintentional disclosure of local files from the packaging machine into a generated .skill artifact, but requires local execution of the packaging script on attacker-controlled skill contents. This issue has been fixed in version 2026.2.18.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 4.6,
+        "baseSeverity": "MEDIUM",
+        "vectorString": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/c275932aa4230fb7a8212fe1b9d2a18424874b3f",
+        "https://github.com/openclaw/openclaw/commit/ee1d6427b544ccadd73e02b1630ea5c29ba9a9f0",
+        "https://github.com/openclaw/openclaw/pull/20796",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-r6h2-5gqq-v5v6"
+      ],
+      "severity": "MEDIUM",
+      "solution_actions": [
+        "Update OpenClaw to version 2026.2.18 or higher.",
+        "Rebuild affected .skill archives."
+      ],
+      "solution_overview": "Update OpenClaw to version 2026.2.18 or later to fix archive creation issues.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27485 - OpenClaw affected by Stored XSS in Control UI via unsanitized assistant name/avatar in inline script injection",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_uid": 29,
+      "category": [
+        "authorization"
+      ],
+      "cve": "CVE-2026-27484",
+      "cvss": 2.3,
+      "cwe": "CWE-862: Missing Authorization",
+      "description": "OpenClaw is a personal AI assistant. In versions 2026.2.17 and below, the Discord moderation action handling (timeout, kick, ban) uses sender identity from request parameters in tool-driven flows, instead of trusted runtime sender context. In setups where Discord moderation actions are enabled and the bot has the necessary guild permissions, a non-admin user can request moderation actions by spoofing sender identity fields. This issue has been fixed in version 2026.2.18.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 2.3,
+        "baseSeverity": "LOW",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "product": [
+        "Openclaw"
+      ],
+      "product_display": "Openclaw",
+      "published_date": "2026-02-21",
+      "references": [
+        "https://github.com/openclaw/openclaw/commit/775816035ecc6bb243843f8000c9a58ff609e32d",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.2.19",
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-wh94-p5m6-mr7j"
+      ],
+      "severity": "LOW",
+      "solution_actions": [
+        "Update OpenClaw to version 2026.2.18 or later.",
+        "Ensure bot has necessary guild permissions."
+      ],
+      "solution_overview": "Update OpenClaw to version 2026.2.18 to address unauthorized Discord moderation actions.",
+      "technology": "openclaw",
+      "title": "CVE-2026-27484 - OpenClaw Discord moderation authorization used untrusted sender identity in tool-driven flows",
+      "_product_display": "Openclaw"
+    },
+    {
+      "_uid": 36,
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-2041",
+      "cvss": 7.2,
+      "cwe": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "description": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Nagios Host. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the zabbixagent_configwizard_func method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-28250.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 7.2,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update Nagios Host to the latest version.",
+        "Apply relevant security patches or advisories.",
+        "Review and restrict access to zabbixagent_configwizard_func.",
+        "Validate all user inputs for system calls."
+      ],
+      "solution_overview": "Apply vendor patches to address command injection and RCE in Nagios Host.",
+      "technology": "zabbix",
+      "title": "CVE-2026-2041 - Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability",
+      "_product_display": ""
+    },
+    {
+      "_uid": 42,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2857",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was determined in D-Link DWR-M960 1.01.07. Affected by this issue is the function sub_423E00 of the file /boafrm/formPortFw of the component Port Forwarding Configuration Endpoint. This manipulation of the argument submit-url causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/14",
+        "https://vuldb.com/?ctiid.347096",
+        "https://vuldb.com/?id.347096",
+        "https://vuldb.com/?submit.754476",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to a patched version.",
+        "Apply vendor-supplied security updates.",
+        "Monitor for exploit attempts."
+      ],
+      "solution_overview": "Update the affected device to a patched firmware version to fix the stack-based buffer overflow.",
+      "technology": "d-link",
+      "title": "CVE-2026-2857 - D-Link DWR-M960 Port Forwarding Configuration Endpoint formPortFw sub_423E00 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 43,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2856",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was found in D-Link DWR-M960 1.01.07. Affected by this vulnerability is the function sub_424AFC of the file /boafrm/formFilter of the component Filter Configuration Endpoint. The manipulation of the argument submit-url results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been made public and could be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/13",
+        "https://vuldb.com/?ctiid.347095",
+        "https://vuldb.com/?id.347095",
+        "https://vuldb.com/?submit.754474",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the D-Link DWR-M960 firmware.",
+        "Apply vendor-released patches.",
+        "Monitor for new firmware releases."
+      ],
+      "solution_overview": "Update the device firmware to a patched version to fix stack-based buffer overflow.",
+      "technology": "d-link",
+      "title": "CVE-2026-2856 - D-Link DWR-M960 Filter Configuration Endpoint formFilter sub_424AFC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 44,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2855",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability has been found in D-Link DWR-M960 1.01.07. Affected is the function sub_4648F0 of the file /boafrm/formDdns of the component DDNS Settings Handler. The manipulation of the argument submit-url leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/12",
+        "https://vuldb.com/?ctiid.347094",
+        "https://vuldb.com/?id.347094",
+        "https://vuldb.com/?submit.754458",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the DDNS Settings Handler component.",
+        "Apply vendor patches for version 1.01.07.",
+        "Review DDNS settings for submit-url manipulation."
+      ],
+      "solution_overview": "Update the DDNS Settings Handler to patch the stack-based buffer overflow vulnerability.",
+      "technology": "d-link",
+      "title": "CVE-2026-2855 - D-Link DWR-M960 DDNS Settings formDdns sub_4648F0 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 45,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2854",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A flaw has been found in D-Link DWR-M960 1.01.07. This impacts the function sub_4611CC of the file /boafrm/formNtp of the component NTP Configuration Endpoint. Executing a manipulation of the argument submit-url can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/11",
+        "https://vuldb.com/?ctiid.347093",
+        "https://vuldb.com/?id.347093",
+        "https://vuldb.com/?submit.754457",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update D-Link DWR-M960 firmware to the latest version.",
+        "Apply vendor-supplied patches or updates immediately.",
+        "Restrict remote access to NTP configuration endpoint."
+      ],
+      "solution_overview": "Update firmware to patch stack-based buffer overflow vulnerability.",
+      "technology": "d-link",
+      "title": "CVE-2026-2854 - D-Link DWR-M960 NTP Configuration Endpoint formNtp sub_4611CC stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 46,
+      "category": [
+        "memory-corruption"
+      ],
+      "cve": "CVE-2026-2853",
+      "cvss": 9,
+      "cwe": "CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer\nCWE-121: Stack-based Buffer Overflow",
+      "description": "A vulnerability was detected in D-Link DWR-M960 1.01.07. This affects the function sub_462E14 of the file /boafrm/formSysLog of the component System Log Configuration Endpoint. Performing a manipulation of the argument submit-url results in stack-based buffer overflow. The attack can be initiated remotely. The exploit is now public and may be used.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 9,
+        "baseSeverity": null,
+        "vectorString": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+      },
+      "product": [
+        "Dwr m960 firmware"
+      ],
+      "product_display": "Dwr m960 firmware",
+      "published_date": "2026-02-20",
+      "references": [
+        "https://github.com/LX-66-LX/cve-new/issues/10",
+        "https://vuldb.com/?ctiid.347092",
+        "https://vuldb.com/?id.347092",
+        "https://vuldb.com/?submit.754456",
+        "https://www.dlink.com/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the device firmware to the latest version.",
+        "Apply vendor-provided patches for the System Log Configuration.",
+        "Restrict access to the System Log Configuration endpoint."
+      ],
+      "solution_overview": "Update firmware to patch stack-based buffer overflow vulnerability in System Log Configuration.",
+      "technology": "d-link",
+      "title": "CVE-2026-2853 - D-Link DWR-M960 System Log Configuration Endpoint formSysLog sub_462E14 stack-based overflow",
+      "_product_display": "Dwr m960 firmware"
+    },
+    {
+      "_uid": 47,
+      "category": [
+        "misconfiguration"
+      ],
+      "cve": "CVE-2026-2473",
+      "cvss": 7.7,
+      "cwe": "CWE-340: Generation of Predictable Numbers or Identifiers",
+      "description": "Predictable bucket naming in Vertex AI Experiments in Google Cloud Vertex AI from version 1.21.0 up to (but not including) 1.133.0 on Google Cloud Platform allows an unauthenticated remote attacker to achieve cross-tenant remote code execution, model theft, and poisoning via pre-creating predictably named Cloud Storage buckets (Bucket Squatting).\n\nThis vulnerability was patched and no customer action is needed.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 7.7,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-012"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Verify the system is updated to a non-vulnerable version.",
+        "Monitor systems for any unexpected behavior."
+      ],
+      "solution_overview": "This vulnerability is already patched by the vendor and requires no customer action.",
+      "technology": "google",
+      "title": "CVE-2026-2473 - Bucket Squatting in Vertex AI Experiments leads to RCE and Model Theft.",
+      "_product_display": ""
+    },
+    {
+      "_uid": 48,
+      "category": [
+        "xss"
+      ],
+      "cve": "CVE-2026-2472",
+      "cvss": 8.6,
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "description": "Stored Cross-Site Scripting (XSS) in the _genai/_evals_visualization component of Google Cloud Vertex AI SDK (google-cloud-aiplatform) versions from 1.98.0 up to (but not including) 1.131.0 allows an unauthenticated remote attacker to execute arbitrary JavaScript in a victim's Jupyter or Colab environment via injecting script escape sequences into model evaluation results or dataset JSON data.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 8.6,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-011"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the google-cloud-aiplatform SDK to version 1.131.0 or later.",
+        "Sanitize all user-supplied input before displaying it.",
+        "Implement strict content security policies.",
+        "Educate users about potential XSS risks."
+      ],
+      "solution_overview": "Update Google Cloud Vertex AI SDK to a version that includes security fixes for stored XSS vulnerabilities.",
+      "technology": "google",
+      "title": "CVE-2026-2472 - Stored Cross-Site Scripting (XSS) in Vertex AI Python SDK Visualization",
+      "_product_display": ""
+    }
+  ],
+  "news": []
+}

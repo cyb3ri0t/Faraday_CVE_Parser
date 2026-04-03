@@ -1,0 +1,156 @@
+{
+  "client": "ERSEL Bank",
+  "bulletin_date": "23-02-2026",
+  "finalized_at": "2026-02-23T16:27:34.823264",
+  "total_cves_in_email": 4,
+  "total_news_items": 2,
+  "vulnerabilities": [
+    {
+      "category": [
+        "path-traversal"
+      ],
+      "cve": "CVE-2026-21420",
+      "cvss": 7.3,
+      "cwe": "CWE-427: Uncontrolled Search Path Element",
+      "description": "Dell Repository Manager (DRM), versions prior to 3.4.8, contains an Uncontrolled Search Path Element vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to arbitrary code execution and escalation of privileges.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 7.3,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+      },
+      "published_date": "2026-02-23",
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update Dell Repository Manager to version 3.4.8 or later.",
+        "Apply vendor-supplied patches or updates.",
+        "Restrict local access for low-privileged users.",
+        "Monitor for suspicious activity."
+      ],
+      "solution_overview": "Update Dell Repository Manager to version 3.4.8 or later to fix arbitrary code execution and privilege escalation.",
+      "technology": "dell",
+      "title": "CVE-2026-21420 - Dell Repository Manager Uncontrolled Search Path Element Remote Code Execution Vulnerability",
+      "_uid": 1,
+      "_product_display": ""
+    },
+    {
+      "category": [
+        "injection"
+      ],
+      "cve": "CVE-2026-2041",
+      "cvss": 7.2,
+      "cwe": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "description": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Nagios Host. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the zabbixagent_configwizard_func method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-28250.",
+      "false_positive": false,
+      "is_remote": false,
+      "metrics": {
+        "baseScore": 7.2,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update Nagios Host to the latest version.",
+        "Apply relevant security patches or advisories.",
+        "Review and restrict access to zabbixagent_configwizard_func.",
+        "Validate all user inputs for system calls."
+      ],
+      "solution_overview": "Apply vendor patches to address command injection and RCE in Nagios Host.",
+      "technology": "zabbix",
+      "title": "CVE-2026-2041 - Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability",
+      "_uid": 3,
+      "_product_display": ""
+    },
+    {
+      "category": [
+        "misconfiguration"
+      ],
+      "cve": "CVE-2026-2473",
+      "cvss": 7.7,
+      "cwe": "CWE-340: Generation of Predictable Numbers or Identifiers",
+      "description": "Predictable bucket naming in Vertex AI Experiments in Google Cloud Vertex AI from version 1.21.0 up to (but not including) 1.133.0 on Google Cloud Platform allows an unauthenticated remote attacker to achieve cross-tenant remote code execution, model theft, and poisoning via pre-creating predictably named Cloud Storage buckets (Bucket Squatting).\n\nThis vulnerability was patched and no customer action is needed.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 7.7,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/U:Clear"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-012"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Verify the system is updated to a non-vulnerable version.",
+        "Monitor systems for any unexpected behavior."
+      ],
+      "solution_overview": "This vulnerability is already patched by the vendor and requires no customer action.",
+      "technology": "google",
+      "title": "CVE-2026-2473 - Bucket Squatting in Vertex AI Experiments leads to RCE and Model Theft.",
+      "_uid": 4,
+      "_product_display": ""
+    },
+    {
+      "category": [
+        "xss"
+      ],
+      "cve": "CVE-2026-2472",
+      "cvss": 8.6,
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "description": "Stored Cross-Site Scripting (XSS) in the _genai/_evals_visualization component of Google Cloud Vertex AI SDK (google-cloud-aiplatform) versions from 1.98.0 up to (but not including) 1.131.0 allows an unauthenticated remote attacker to execute arbitrary JavaScript in a victim's Jupyter or Colab environment via injecting script escape sequences into model evaluation results or dataset JSON data.",
+      "false_positive": false,
+      "is_remote": true,
+      "metrics": {
+        "baseScore": 8.6,
+        "baseSeverity": "HIGH",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/U:Amber"
+      },
+      "published_date": "2026-02-20",
+      "references": [
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-011"
+      ],
+      "severity": "HIGH",
+      "solution_actions": [
+        "Update the google-cloud-aiplatform SDK to version 1.131.0 or later.",
+        "Sanitize all user-supplied input before displaying it.",
+        "Implement strict content security policies.",
+        "Educate users about potential XSS risks."
+      ],
+      "solution_overview": "Update Google Cloud Vertex AI SDK to a version that includes security fixes for stored XSS vulnerabilities.",
+      "technology": "google",
+      "title": "CVE-2026-2472 - Stored Cross-Site Scripting (XSS) in Vertex AI Python SDK Visualization",
+      "_uid": 5,
+      "_product_display": ""
+    }
+  ],
+  "news": [
+    {
+      "title": "Active Phishing Campaign Using Fake Google Docs Links to Steal Persistent Microsoft 365 Access Tokens",
+      "description": "An ongoing phishing campaign is targeting corporate email accounts, primarily in organizations. Attackers distribute emails that appear to share legitimate documents—such as reports, quotes, or similar files—via links hosted on the legitimate Google Sites platform (sites[.]google[.]com), mimicking a real shared Google Docs experience to build trust. When a recipient clicks the link, they are redirected to a counterfeit Microsoft 365/Outlook login page that closely imitates the official authentication interface. By entering their credentials and completing the login process (including any MFA prompt), the victim unwittingly provides the attackers with long-term OAuth 2.0 Access Tokens and Refresh Tokens. These tokens are captured directly from a successful authentication session, rendering traditional MFA less effective against persistent access.",
+      "affected": "",
+      "workaround": "",
+      "remediation": "",
+      "verification_closure": "",
+      "references": []
+    },
+    {
+      "title": "AI-Augmented Hacker Breaches Over 600 FortiGate Firewalls Across 55 Countries in Just 5 Weeks Using Weak Credentials and Generative AI Tools",
+      "description": "A financially motivated, Russian-speaking threat actor with low-to-medium technical skills conducted a large-scale campaign from January 11 to February 18, 2026, compromising more than 600 Fortinet FortiGate firewalls in 55 countries. No FortiGate vulnerabilities or zero-days were exploited—instead, the attacker targeted internet-exposed management interfaces (commonly on ports 443, 8443, 10443, and 4443) and brute-forced devices protected only by weak, single-factor credentials lacking multi-factor authentication (MFA). Once inside, the intruder extracted sensitive configuration data, including: SSL-VPN and administrative credentials (often recoverable in plain text or decryptable form) Firewall policies, IPsec VPN settings, internal network topology, routing tables, and host details This information was fed into custom tools and commercial generative AI services (such as models from providers like DeepSeek and Claude) to automate analysis, generate attack plans, write reconnaissance scripts (in Python and Go), develop lateral movement strategies, and create operational documentation in Russian. A notable custom component was an AI-orchestration server (ARXON using a Model Context Protocol) that ingested network data and produced structured instructions for escalation, including DCSync attacks via tools like Meterpreter and Mimikatz to harvest NTLM hashes from Active Directory domain controllers.",
+      "affected": "",
+      "workaround": "",
+      "remediation": "",
+      "verification_closure": "",
+      "references": []
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "cves": [
+    {
+      "name": "CVE-2026-21420 - Dell Repository Manager Uncontrolled Search Path Element Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-21420",
+      "severity": "high",
+      "description": "Dell Repository Manager (DRM), versions prior to 3.4.8, contains an Uncontrolled Search Path Element vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to arbitrary code execution and escalation of privileges.",
+      "resolution": "Update Dell Repository Manager to version 3.4.8 or later to fix arbitrary code execution and privilege escalation.\n\nRemediation steps:\n  • Update Dell Repository Manager to version 3.4.8 or later.\n  • Apply vendor-supplied patches or updates.\n  • Restrict local access for low-privileged users.\n  • Monitor for suspicious activity.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-21420",
+        "https://www.dell.com/support/kbdoc/en-us/000430183/dsa-2026-059-security-update-for-dell-repository-manager-vulnerability"
+      ],
+      "cwe": "CWE-427",
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [
+        "path-traversal"
+      ],
+      "tags": [
+        "path-traversal",
+        "dell",
+        "cwe-427",
+        "high",
+        "av:local",
+        "ac:low",
+        "local",
+        "low-epss",
+        "year-2026"
+      ],
+      "data": "CVSS Score   : 7.3\nCVSS Vector  : CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H\nCVSS Version : 3.1\nAttack Vector: local\nPrivileges   : low\nUser Interact: required\nPublished    : 2026-02-23\nTechnology   : dell\nInternal UID : 1\nRemote       : False\n\nEPSS Score   : 0.0021 (12.3% percentile) 🟢",
+      "host_ip": "192.0.2.1",
+      "host_os": "",
+      "host_description": "[Virtual] Technology: dell — nessun host fisico assegnato",
+      "host_hostname": "virtual-dell",
+      "epss_score": 0.0021,
+      "epss_percentile": 0.123,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "cvss_score": 7.3,
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cvss_version": "3.1",
+      "attack_vector": "local",
+      "attack_complexity": "low",
+      "privileges_required": "low",
+      "user_interaction": "required",
+      "scope": "unchanged",
+      "is_network_exploitable": false,
+      "technology": "dell",
+      "is_remote": false,
+      "false_positive": false,
+      "published_date": "2026-02-23",
+      "cwe_full": "CWE-427: Uncontrolled Search Path Element",
+      "solution_actions": [
+        "Update Dell Repository Manager to version 3.4.8 or later.",
+        "Apply vendor-supplied patches or updates.",
+        "Restrict local access for low-privileged users.",
+        "Monitor for suspicious activity."
+      ],
+      "category": [
+        "path-traversal"
+      ],
+      "_uid": 1,
+      "_product_display": ""
+    },
+    {
+      "name": "CVE-2026-2041 - Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability",
+      "cve": "CVE-2026-2041",
+      "severity": "high",
+      "description": "Nagios Host zabbixagent_configwizard_func Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Nagios Host.",
+      "resolution": "Apply vendor patches to address command injection and RCE in Nagios Host.\n\nRemediation steps:\n  • Update Nagios Host to the latest version.\n  • Apply relevant security patches or advisories.\n  • Review and restrict access to zabbixagent_configwizard_func.\n  • Validate all user inputs for system calls.",
+      "refs": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-2041",
+        "https://www.nagios.com/changelog/nagios-xi/nagios-xi-2026r1-0-1/",
+        "https://www.zerodayinitiative.com/advisories/ZDI-26-073/"
+      ],
+      "cwe": "CWE-78",
+      "status": "opened",
+      "confirmed": true,
+      "easeofresolution": "simple",
+      "impact": {
+        "confidentiality": true,
+        "integrity": true,
+        "availability": true,
+        "accountability": false
+      },
+      "policyviolations": [
+        "injection"
+      ],
+      "tags": [
+        "injection",
+        "zabbix",
+        "cwe-78",
+        "high",
+        "av:network",
+        "ac:low",
+        "local",
+        "medium-epss",
+        "year-2026"
+      ],
+      "data": "CVSS Score   : 7.2\nCVSS Vector  : CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H\nCVSS Version : 3.0\nAttack Vector: network\nPrivileges   : high\nUser Interact: none\nPublished    : 2026-02-20\nTechnology   : zabbix\nInternal UID : 3\nRemote       : False\n\nEPSS Score   : 0.0312 (34.7% percentile) 🟡",
+      "host_ip": "192.0.2.2",
+      "host_os": "",
+      "host_description": "[Virtual] Technology: zabbix — nessun host fisico assegnato",
+      "host_hostname": "virtual-zabbix",
+      "epss_score": 0.0312,
+      "epss_percentile": 0.347,
+      "kev_exploited": false,
+      "kev_due_date": null,
+      "kev_action": null,
+      "cvss_score": 7.2,
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cvss_version": "3.0",
+      "attack_vector": "network",
+      "attack_complexity": "low",
+      "privileges_required": "high",
+      "user_interaction": "none",
+      "scope": "unchanged",
+      "is_network_exploitable": true,
+      "technology": "zabbix",
+      "is_remote": false,
+      "false_positive": false,
+      "published_date": "2026-02-20",
+      "cwe_full": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "solution_actions": [
+        "Update Nagios Host to the latest version.",
+        "Apply relevant security patches or advisories.",
+        "Review and restrict access to zabbixagent_configwizard_func.",
+        "Validate all user inputs for system calls."
+      ],
+      "category": [
+        "injection"
+      ],
+      "_uid": 3,
+      "_product_display": ""
+    }
+  ],
+  "_meta": {
+    "source_file": "my_db.json",
+    "total_cves": 4,
+    "kev_count": 0,
+    "high_epss": 0,
+    "false_positives": 0,
+    "virtual_hosts": {
+      "dell": "192.0.2.1",
+      "zabbix": "192.0.2.2",
+      "google": "192.0.2.3"
+    },
+    "enrichment": {
+      "epss": true,
+      "cisa_kev": true
+    }
+  }
+}
