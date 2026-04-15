@@ -128,6 +128,13 @@ Il blocco `cvss3` (o `cvss2`/`cvss4`) include:
 
 Faraday usa questi tre campi per popolare la colonna CVSS nella UI.
 
+#### CVSS sintetico (allineamento allo standard CVSS v3 di Faraday)
+
+Quando la sorgente **non** fornisce un CVSS v3 “standard” utilizzabile da Faraday,
+la pipeline genera un **CVSS sintetico** e lo scrive nel blocco `cvss3` così da
+aggiornare/normalizzare il valore mostrato in Faraday alla metrica **CVSS v3**
+(colonna CVSS), mantenendo comunque eventuali `cvss2`/`cvss4` se presenti.
+
 ---
 
 ## Architettura interna
